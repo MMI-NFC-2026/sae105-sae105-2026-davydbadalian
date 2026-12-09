@@ -68,69 +68,81 @@
                         <label for="mois-fevrier">Février 2027</label>
                     </fieldset>
                 </details>
-                <button type="submit">Filtrer</button>
+                <button class="btn btn--primaire" type="submit">Filtrer</button>
             </fieldset>
         </form>
         <p>6 rendez-vous cet hiver</p>
-        <ul>
+        <ul class="cartes">
             <li>
-                <article>
-                    <img src="/public/img/item-1-rencontre-avec-helene-varenne.webp"
+                <article class="carte">
+                    <img class="carte__image" src="/public/img/item-1-rencontre-avec-helene-varenne.webp"
                         alt="Une pile de romans neufs sur une table." width="780" height="520">
-                    <p>Rencontre</p>
-                    <h2><a href="/rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h2>
-                    <p><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
-                    <p>Sur réservation · 40 places</p>
+                    <div class="carte__contenu">
+                        <p class="etiquette">Rencontre</p>
+                        <h2 class="carte__titre"><a class="carte__lien" href="/rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h2>
+                        <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
+                        <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Sur réservation · 40 places</p>
+                    </div>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="/public/img/item-2-club-de-lecture-premiers-romans.webp"
+                <article class="carte">
+                    <img class="carte__image" src="/public/img/item-2-club-de-lecture-premiers-romans.webp"
                         alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520">
-                    <p>Club de lecture</p>
-                    <h2><a href="/club-premiers-romans.html">Club de lecture : premiers romans</a></h2>
-                    <p><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time></p>
-                    <p>Entrée libre · 15 places</p>
+                    <div class="carte__contenu">
+                        <p class="etiquette">Club de lecture</p>
+                        <h2 class="carte__titre"><a class="carte__lien" href="/club-premiers-romans.html">Club de lecture : premiers romans</a></h2>
+                        <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time></p>
+                        <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Entrée libre · 15 places</p>
+                    </div>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="/public/img/item-3-contes-au-coin-du-feu.webp"
+                <article class="carte">
+                    <img class="carte__image" src="/public/img/item-3-contes-au-coin-du-feu.webp"
                         alt="Un album illustré ouvert, des mains d’enfant." width="780" height="518">
-                    <p>Lecture jeunesse</p>
-                    <h2>Contes au coin du feu</h2>
-                    <p><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time></p>
-                    <p>Dès 4 ans · gratuit</p>
+                    <div class="carte__contenu">
+                        <p class="etiquette">Lecture jeunesse</p>
+                        <h2 class="carte__titre">Contes au coin du feu</h2>
+                        <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time></p>
+                        <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Dès 4 ans · gratuit</p>
+                    </div>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="/public/img/item-4-rencontre-avec-samuel-kerbrat.webp"
+                <article class="carte">
+                    <img class="carte__image" src="/public/img/item-4-rencontre-avec-samuel-kerbrat.webp"
                         alt="Une table de dédicace, un stylo et un livre." width="780" height="520">
-                    <p>Rencontre</p>
-                    <h2>Rencontre avec Samuel Kerbrat</h2>
-                    <p><time datetime="2027-01-23T17:00">Sam. 23 janv. · 17 h</time></p>
-                    <p>Sur réservation · 40 places</p>
+                    <div class="carte__contenu">
+                        <p class="etiquette">Rencontre</p>
+                        <h2 class="carte__titre">Rencontre avec Samuel Kerbrat</h2>
+                        <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-01-23T17:00">Sam. 23 janv. · 17 h</time></p>
+                        <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Sur réservation · 40 places</p>
+                    </div>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="/public/img/item-5-club-de-lecture-polars.webp"
+                <article class="carte">
+                    <img class="carte__image" src="/public/img/item-5-club-de-lecture-polars.webp"
                         alt="Un roman policier et une tasse de café." width="780" height="585">
-                    <p>Club de lecture</p>
-                    <h2>Club de lecture : polars</h2>
-                    <p><time datetime="2027-01-26T18:30">Mar. 26 janv. · 18 h 30</time></p>
-                    <p>Entrée libre · 15 places</p>
+                    <div class="carte__contenu">
+                        <p class="etiquette">Club de lecture</p>
+                        <h2 class="carte__titre">Club de lecture : polars</h2>
+                        <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-01-26T18:30">Mar. 26 janv. · 18 h 30</time></p>
+                        <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Entrée libre · 15 places</p>
+                    </div>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="/public/img/item-6-atelier-d-ecriture.webp"
+                <article class="carte">
+                    <img class="carte__image" src="/public/img/item-6-atelier-d-ecriture.webp"
                         alt="Un carnet et un stylo sur une table en bois." width="780" height="520">
-                    <p>Atelier</p>
-                    <h2>Atelier d’écriture : la nouvelle</h2>
-                    <p><time datetime="2027-02-06T10:00">Sam. 6 févr. · 10 h</time></p>
-                    <p>Sur réservation · 10 places · 15 €</p>
+                    <div class="carte__contenu">
+                        <p class="etiquette">Atelier</p>
+                        <h2 class="carte__titre">Atelier d’écriture : la nouvelle</h2>
+                        <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-02-06T10:00">Sam. 6 févr. · 10 h</time></p>
+                        <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Sur réservation · 10 places · 15 €</p>
+                    </div>
                 </article>
             </li>
         </ul>
