@@ -3,10 +3,12 @@
 Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
 
 ## La maquette
-
+Ajout du lien « Mentions légales » dans le menu, pour avoir le même menu que le site.
 ## Le HTML
 Qu’est-ce que « Effort » dans Squoosh ?
 Le temps de compression : il ne change pas la qualité, seulement un peu le poids.	
+J’ai vérifié toutes les pages avec les validateurs du W3C.
+
 ## Le CSS
 
 ## Le défi de ma charte
@@ -51,3 +53,4 @@ Maintenant, la maquette et le site ont le même menu de 5 liens et les mêmes te
 
 
 J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vérifié toutes les informations qu’elle m’a données avec le cours afin de respecter les consignes.
+
