@@ -1,0 +1,127 @@
+/* Polices (woff2, en local) */
+@font-face {
+  font-family: "Nunito";
+  src: url("/src/fonts/nunito-v32-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("/src/fonts/nunito-v32-latin-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("/src/fonts/nunito-sans-v19-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("/src/fonts/nunito-sans-v19-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Charte */
+:root {
+  /* Mode 1 */
+  /* color */
+  --couleur-accent: #3b6637;
+  --couleur-accent-doux: #d8e5c0;
+  --couleur-bordure: #c8ccb2;
+  --couleur-surface: #f4f1e8;
+  --couleur-surface-alt: #e4e7d4;
+  --couleur-surface-sombre: #233428;
+  --couleur-texte: #1d2a20;
+  --couleur-texte-doux: #4f5b4c;
+  --couleur-texte-inverse: var(--couleur-surface);
+  /* number */
+  --espace-2xs: 0.25rem;
+  --espace-xs: 0.5rem;
+  --espace-s: 0.75rem;
+  --espace-m: 1rem;
+  --espace-l: 1.5rem;
+  --espace-xl: 2.5rem;
+  --espace-2xl: 4rem;
+  --rayons-petit: 0.25rem;
+  --rayons-moyen: 0.5rem;
+  --rayons-grand: 2rem;
+  --rayons-arche-petite: 4.75rem;
+  --rayons-arche: 9.75rem;
+  --rayons-pilule: 62.4375rem;
+  --texte-s: 0.875rem;
+  --texte-m: 1.0625rem;
+  --texte-l: 1.25rem;
+  --texte-xl: 1.5rem;
+  --texte-2xl: 1.8125rem;
+  --texte-3xl: 2.1875rem;
+  /* polices */
+  --police-titre: "Nunito", system-ui, sans-serif;
+  --police-texte: "Nunito Sans", system-ui, sans-serif;
+}
+
+/* ===== Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police-texte);
+  font-size: var(--texte-m);
+  line-height: 1.55;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-surface);
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+header,
+main,
+footer {
+  padding-inline: var(--espace-l);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--espace-xs);
+  font-family: var(--police-titre);
+}
+
+h1 {
+  font-size: var(--texte-3xl);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: var(--texte-2xl);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  font-size: var(--texte-xl);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0 0 var(--espace-m);
+}
+
+a {
+  color: var(--couleur-accent);
+}
