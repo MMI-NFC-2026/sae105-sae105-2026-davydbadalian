@@ -28,16 +28,18 @@
             </ul>
         </nav>
     </header>
-    <main>
-        <p>Erreur 404</p>
+    <main class="page erreur">
+        <p class="etiquette">Erreur 404</p>
         <h1>Page introuvable</h1>
-        <p>Cette page n’existe pas ou a changé d’adresse. Cherchez un livre ou une rencontre, ou revenez à l’accueil.</p>
-        <form action="https://duckduckgo.com/" method="get">
-            <label for="recherche">Rechercher sur le site</label>
-            <input type="search" id="recherche" name="q" placeholder="Un livre, une rencontre…">
-            <button class="btn btn--primaire" type="submit">Rechercher</button>
+        <p class="chapo">Cette page n’existe pas ou a changé d’adresse. Cherchez un livre ou une rencontre, ou revenez à l’accueil.</p>
+        <form class="formulaire formulaire--serre erreur__recherche" action="https://duckduckgo.com/" method="get">
+            <div class="formulaire__champ">
+                <label class="formulaire__label" for="recherche">Rechercher sur le site</label>
+                <input class="formulaire__saisie" type="search" id="recherche" name="q" placeholder="Un livre, une rencontre…">
+            </div>
+            <button class="btn btn--primaire" type="submit">Rechercher<img src="/public/icones/fleche.svg" alt="" width="24" height="24"></button>
         </form>
-        <a class="btn btn--secondaire" href="/index.html">Retour à l’accueil</a>
+        <a class="btn btn--secondaire" href="/index.html">Retour à l’accueil<img src="/public/icones/fleche-sombre.svg" alt="" width="24" height="24"></a>
     </main>
     <footer class="pied">
         <p class="pied__logo"><img src="/public/icones/logo-livre-clair.svg" alt="" width="24" height="24">Marque-Page</p>
