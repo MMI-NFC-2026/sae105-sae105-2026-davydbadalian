@@ -28,7 +28,7 @@
             </ul>
         </nav>
     </header>
-    <main>
+    <main class="fiche">
         <nav class="fil-ariane" aria-label="Fil d’Ariane">
             <ol class="fil-ariane__liste">
                 <li class="fil-ariane__element"><a class="fil-ariane__lien" href="/index.html">Accueil</a></li>
@@ -36,62 +36,64 @@
                 <li class="fil-ariane__element">Club de lecture : premiers romans</li>
             </ol>
         </nav>
-        <p>Club de lecture</p>
+        <p class="etiquette">Club de lecture</p>
         <h1>Club de lecture : premiers romans</h1>
-        <p>Chaque mois, le club lit un premier roman paru dans l’année. Ce mois-ci : <cite>Le Silence des forges</cite>, de Mathis Roy, un huis clos dans une usine désaffectée de la vallée.</p>
-        <figure>
-            <img src="/public/img/item-2-club-de-lecture-premiers-romans.webp" alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520">
-            <figcaption>Le club se retrouve autour de la grande table du café.</figcaption>
+        <p class="chapo">Chaque mois, le club lit un premier roman paru dans l’année. Ce mois-ci : <cite>Le Silence des forges</cite>, de Mathis Roy, un huis clos dans une usine désaffectée de la vallée.</p>
+        <figure class="fiche__figure">
+            <img class="fiche__image" src="/public/img/item-2-club-de-lecture-premiers-romans.webp" alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520">
+            <figcaption class="fiche__legende">Le club se retrouve autour de la grande table du café.</figcaption>
         </figure>
-        <ul>
-            <li>
-                <p>Date</p>
-                <p><time datetime="2027-01-12T18:30">mardi 12 janvier 2027, 18 h 30</time></p>
+        <ul class="infos">
+            <li class="infos__element">
+                <p class="infos__libelle">Date</p>
+                <p class="infos__valeur"><time datetime="2027-01-12T18:30">mardi 12 janvier 2027, 18 h 30</time></p>
             </li>
-            <li>
-                <p>Animation</p>
-                <p>Malik, libraire</p>
+            <li class="infos__element">
+                <p class="infos__libelle">Animation</p>
+                <p class="infos__valeur">Malik, libraire</p>
             </li>
-            <li>
-                <p>Durée</p>
-                <p>1 h 30</p>
+            <li class="infos__element">
+                <p class="infos__libelle">Durée</p>
+                <p class="infos__valeur">1 h 30</p>
             </li>
-            <li>
-                <p>Entrée</p>
-                <p>libre, boisson offerte</p>
+            <li class="infos__element">
+                <p class="infos__libelle">Entrée</p>
+                <p class="infos__valeur">libre, boisson offerte</p>
             </li>
-            <li>
-                <p>Places</p>
-                <p>15, il en reste 6</p>
+            <li class="infos__element">
+                <p class="infos__libelle">Places</p>
+                <p class="infos__valeur">15, il en reste 6</p>
             </li>
         </ul>
-        <a class="btn btn--primaire" href="/contact.html">Réserver une place</a>
-        <section>
+        <a class="btn btn--primaire" href="/contact.html">Réserver une place<img src="/public/icones/fleche.svg" alt="" width="24" height="24"></a>
+        <section class="fiche__bloc">
             <h2>Au programme</h2>
-            <ul>
-                <li>Un tour de table : ce que chacun a pensé du livre</li>
-                <li>Une discussion autour de trois passages choisis par le club</li>
-                <li>Le vote du livre du mois suivant</li>
-                <li>5 % de remise sur le livre choisi</li>
+            <ul class="programme">
+                <li class="programme__element"><img src="/public/icones/coche.svg" alt="" width="24" height="24">Un tour de table : ce que chacun a pensé du livre</li>
+                <li class="programme__element"><img src="/public/icones/coche.svg" alt="" width="24" height="24">Une discussion autour de trois passages choisis par le club</li>
+                <li class="programme__element"><img src="/public/icones/coche.svg" alt="" width="24" height="24">Le vote du livre du mois suivant</li>
+                <li class="programme__element"><img src="/public/icones/coche.svg" alt="" width="24" height="24">5 % de remise sur le livre choisi</li>
             </ul>
         </section>
-        <section>
+        <section class="fiche__bloc">
             <h2>Le livre</h2>
             <p><cite>Le Silence des forges</cite>, Éditions de l’Établi, 192 pages, 18 €. Pas encore lu ? Venez quand même écouter.</p>
         </section>
-        <section>
-            <h2>En images</h2>
-            <img src="/public/img/fiche-2-galerie-1.webp" alt="Des tasses et des livres sur une grande table." width="600" height="400">
-            <img src="/public/img/fiche-2-galerie-2.webp" alt="Une étagère de romans en gros plan." width="400" height="712">
+        <section class="fiche__bloc galerie">
+            <h2 class="galerie__titre">En images</h2>
+            <img class="galerie__image" src="/public/img/fiche-2-galerie-1.webp" alt="Des tasses et des livres sur une grande table." width="600" height="400">
+            <img class="galerie__image" src="/public/img/fiche-2-galerie-2.webp" alt="Une étagère de romans en gros plan." width="400" height="712">
         </section>
-        <section>
+        <section class="fiche__bloc">
             <h2>Un autre rendez-vous ?</h2>
-            <article>
-                <img src="/public/img/item-1-rencontre-avec-helene-varenne.webp" alt="Une pile de romans neufs sur une table." width="780" height="520">
-                <p>Rencontre</p>
-                <h3><a href="/rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
-                <p><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
-                <p>Sur réservation · 40 places</p>
+            <article class="carte">
+                <img class="carte__image" src="/public/img/item-1-rencontre-avec-helene-varenne.webp" alt="Une pile de romans neufs sur une table." width="780" height="520">
+                <div class="carte__contenu">
+                    <p class="etiquette">Rencontre</p>
+                    <h3 class="carte__titre"><a class="carte__lien" href="/rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
+                    <p class="carte__info"><img src="/public/icones/calendrier.svg" alt="" width="16" height="16"><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
+                    <p class="carte__info"><img src="/public/icones/groupe.svg" alt="" width="16" height="16">Sur réservation · 40 places</p>
+                </div>
             </article>
         </section>
     </main>
