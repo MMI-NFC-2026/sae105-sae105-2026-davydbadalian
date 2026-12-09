@@ -8,13 +8,14 @@ Ajout du lien « Mentions légales » dans le menu, pour avoir le même menu que
 Qu’est-ce que « Effort » dans Squoosh ?
 Le temps de compression : il ne change pas la qualité, seulement un peu le poids.	
 J’ai vérifié toutes les pages avec les validateurs du W3C.
-
+J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
 ## Le CSS
  **Le menu popover :** pour le menu mobile, j’ai utilisé les attributs `popover` et `popovertarget`, sans JavaScript. Le bouton ☰ ouvre le menu, le bouton ✕ le ferme
 
 Sources : le cours R111 (partie 03 « Formulaires et interactions natives » : « popover + popovertarget (menu mobile !) »), le TD 2 de R112 « Menu POPOVER pour mobile », et la page MDN 
 
 Pour le pied de page, j’ai ajouté des classes BEM, l’icône du logo et deux div pour regrouper les lignes comme dans la maquette. L’IA a remplacé ce pied de page sur toutes les pages.
+J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
 ## Le défi de ma charte
 
 ## L’accessibilité
@@ -59,3 +60,4 @@ Maintenant, la maquette et le site ont le même menu de 5 liens et les mêmes te
 J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vérifié toutes les informations qu’elle m’a données avec le cours afin de respecter les consignes.
 
 Pour le pied de page, j’ai ajouté des classes BEM, l’icône du logo et deux div pour regrouper les lignes comme dans la maquette. L’IA a remplacé ce pied de page sur toutes les pages.
+J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.

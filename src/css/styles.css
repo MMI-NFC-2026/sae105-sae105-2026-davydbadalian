@@ -272,3 +272,29 @@ a {
   line-height: 1.45;
   color: var(--couleur-accent-doux);
 }
+
+/* Fil d'Ariane */
+.fil-ariane {
+  padding-top: var(--espace-m);
+  margin-bottom: var(--espace-xl);
+}
+
+.fil-ariane__liste {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--texte-s);
+  line-height: 1.45;
+  color: var(--couleur-texte-doux);
+}
+
+.fil-ariane__element + .fil-ariane__element::before {
+  content: "/";
+  padding-inline: var(--espace-xs);
+}
+
+.fil-ariane__lien {
+  color: var(--couleur-texte-doux);
+}
