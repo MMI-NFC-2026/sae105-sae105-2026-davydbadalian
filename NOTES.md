@@ -5,7 +5,8 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## La maquette
 
 ## Le HTML
-
+Qu’est-ce que « Effort » dans Squoosh ?
+Le temps de compression : il ne change pas la qualité, seulement un peu le poids.	
 ## Le CSS
 
 ## Le défi de ma charte
@@ -17,3 +18,10 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## Le JavaScript
 
 ## L’IA
+Qu’est-ce que « Effort » dans Squoosh ?	
+Le temps de compression : il ne change pas la qualité, seulement un peu le poids.	
+
+
+Ma question : quelles balises HTML utiliser pour les rencontres ?
+
+Ce que j’ai retenu : chaque rencontre est un bloc article dans une liste ul. Dedans, il y a le titre, la date avec time et la description. Pour les étapes, j’utilise une liste numérotée ol, parce que les étapes suivent un ordre.
