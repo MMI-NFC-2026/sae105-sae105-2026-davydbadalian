@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact – Marque-Page</title>
+    <meta name="description"
+        content="Écrire à la librairie Marque-Page pour commander un livre, réserver une rencontre ou rejoindre un club de lecture. 21 rue des Tilleuls, Montbéliard.">
+    <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <a href="/index.html">Marque-Page</a>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/rencontres.html">Les rencontres</a></li>
+                <li><a href="/la-librairie.html">La librairie</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="/index.html">Accueil</a></li>
+                <li>Contact</li>
+            </ol>
+        </nav>
+        <h1>Contact</h1>
+        <p> Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+        <form method="post">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+
+            <label for="courriel">Courriel</label>
+            <p id="aide-courriel">Pour vous répondre — jamais transmis.</p>
+            <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="aide-courriel" required>
+
+            <label for="telephone">Téléphone (facultatif)</label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+
+            <details>
+                <summary>Objet</summary>
+                <fieldset>
+                    <legend>Objet</legend>
+                    <input type="radio" id="objet-rencontre" name="objet" value="rencontre" checked>
+                    <label for="objet-rencontre">Réserver une rencontre</label>
+                    <input type="radio" id="objet-livre" name="objet" value="livre">
+                    <label for="objet-livre">Commander un livre</label>
+                    <input type="radio" id="objet-club" name="objet" value="club">
+                    <label for="objet-club">Club de lecture</label>
+                    <input type="radio" id="objet-autre" name="objet" value="autre">
+                    <label for="objet-autre">Autre</label>
+                </fieldset>
+            </details>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <input type="checkbox" id="accord" name="accord" required>
+            <label for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+
+            <button type="submit">Envoyer le message</button>
+        </form>
+        <section>
+            <h2>Nous trouver</h2>
+            <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+            <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+            <p>lire@librairie-marquepage.fr</p>
+            <p>03 53 01 00 88</p>
+        </section>
+    </main>
+    <footer>
+        <p>Marque-Page</p>
+        <p>Librairie indépendante et café</p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        <p>Courriel : lire@librairie-marquepage.fr</p>
+        <p>Téléphone : 03 53 01 00 88</p>
+        <nav aria-label="Liens du pied de page">
+            <ul>
+                <li><a href="/rencontres.html">Les rencontres</a></li>
+                <li><a href="/la-librairie.html">La librairie</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+        <p>© 2027 Marque-Page</p>
+    </footer>
+</body>
+
+</html>
