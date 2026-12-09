@@ -333,7 +333,6 @@ a {
 }
 
 .btn--large {
-  display: flex;
   width: 100%;
 }
 
@@ -503,6 +502,16 @@ a {
 
 .etapes__etape {
   padding-left: var(--espace-xs);
+}
+
+/* numéro de l’étape : grand et vert, sans point (::marker n’est pas dans le cours) */
+.etapes__etape::marker {
+  content: counter(list-item);
+  font-family: var(--police-titre);
+  font-size: var(--texte-2xl);
+  font-weight: 800;
+  line-height: 0;                        /* le grand chiffre n’agrandit pas la ligne */
+  color: var(--couleur-accent);
 }
 
 

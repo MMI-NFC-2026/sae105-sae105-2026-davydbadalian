@@ -51,20 +51,23 @@
                 <label class="formulaire__label" for="telephone">Téléphone (facultatif)</label>
                 <input class="formulaire__saisie" type="tel" id="telephone" name="telephone" autocomplete="tel">
             </div>
-            <details class="formulaire__objet">
-                <summary class="formulaire__nom">Objet</summary>
-                <fieldset class="formulaire__choix">
-                    <legend class="formulaire__legende">Objet</legend>
-                    <input class="formulaire__radio" type="radio" id="objet-rencontre" name="objet" value="rencontre" checked>
-                    <label class="formulaire__option" for="objet-rencontre">Réserver une rencontre</label>
-                    <input class="formulaire__radio" type="radio" id="objet-livre" name="objet" value="livre">
-                    <label class="formulaire__option" for="objet-livre">Commander un livre</label>
-                    <input class="formulaire__radio" type="radio" id="objet-club" name="objet" value="club">
-                    <label class="formulaire__option" for="objet-club">Club de lecture</label>
-                    <input class="formulaire__radio" type="radio" id="objet-autre" name="objet" value="autre">
-                    <label class="formulaire__option" for="objet-autre">Autre</label>
-                </fieldset>
-            </details>
+            <div class="formulaire__champ">
+                <details class="formulaire__objet">
+                    <summary class="formulaire__nom" aria-describedby="aide-objet">Objet</summary>
+                    <fieldset class="formulaire__choix">
+                        <legend class="formulaire__legende">Objet</legend>
+                        <input class="formulaire__radio" type="radio" id="objet-rencontre" name="objet" value="rencontre" checked>
+                        <label class="formulaire__option" for="objet-rencontre">Réserver une rencontre</label>
+                        <input class="formulaire__radio" type="radio" id="objet-livre" name="objet" value="livre">
+                        <label class="formulaire__option" for="objet-livre">Commander un livre</label>
+                        <input class="formulaire__radio" type="radio" id="objet-club" name="objet" value="club">
+                        <label class="formulaire__option" for="objet-club">Club de lecture</label>
+                        <input class="formulaire__radio" type="radio" id="objet-autre" name="objet" value="autre">
+                        <label class="formulaire__option" for="objet-autre">Autre</label>
+                    </fieldset>
+                </details>
+                <p class="formulaire__aide" id="aide-objet">Réserver une rencontre · Commander un livre · Club de lecture · Autre</p>
+            </div>
             <div class="formulaire__champ">
                 <label class="formulaire__label" for="message">Message</label>
                 <textarea class="formulaire__saisie formulaire__saisie--long" id="message" name="message" rows="5" required></textarea>
