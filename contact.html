@@ -28,7 +28,7 @@
             </ul>
         </nav>
     </header>
-    <main>
+    <main class="page">
         <nav class="fil-ariane" aria-label="Fil d’Ariane">
             <ol class="fil-ariane__liste">
                 <li class="fil-ariane__element"><a class="fil-ariane__lien" href="/index.html">Accueil</a></li>
@@ -36,47 +36,52 @@
             </ol>
         </nav>
         <h1>Contact</h1>
-        <p> Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
-        <form method="post">
-            <label for="nom">Nom</label>
-            <input type="text" id="nom" name="nom" autocomplete="name" required>
-
-            <label for="courriel">Courriel</label>
-            <p id="aide-courriel">Pour vous répondre — jamais transmis.</p>
-            <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="aide-courriel" required>
-
-            <label for="telephone">Téléphone (facultatif)</label>
-            <input type="tel" id="telephone" name="telephone" autocomplete="tel">
-
-            <details>
-                <summary>Objet</summary>
-                <fieldset>
-                    <legend>Objet</legend>
-                    <input type="radio" id="objet-rencontre" name="objet" value="rencontre" checked>
-                    <label for="objet-rencontre">Réserver une rencontre</label>
-                    <input type="radio" id="objet-livre" name="objet" value="livre">
-                    <label for="objet-livre">Commander un livre</label>
-                    <input type="radio" id="objet-club" name="objet" value="club">
-                    <label for="objet-club">Club de lecture</label>
-                    <input type="radio" id="objet-autre" name="objet" value="autre">
-                    <label for="objet-autre">Autre</label>
+        <p class="chapo">Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+        <form class="formulaire" method="post">
+            <div class="formulaire__champ">
+                <label class="formulaire__label" for="nom">Nom</label>
+                <input class="formulaire__saisie" type="text" id="nom" name="nom" autocomplete="name" required>
+            </div>
+            <div class="formulaire__champ">
+                <label class="formulaire__label" for="courriel">Courriel</label>
+                <input class="formulaire__saisie" type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="aide-courriel" required>
+                <p class="formulaire__aide" id="aide-courriel">Pour vous répondre — jamais transmis.</p>
+            </div>
+            <div class="formulaire__champ">
+                <label class="formulaire__label" for="telephone">Téléphone (facultatif)</label>
+                <input class="formulaire__saisie" type="tel" id="telephone" name="telephone" autocomplete="tel">
+            </div>
+            <details class="formulaire__objet">
+                <summary class="formulaire__nom">Objet</summary>
+                <fieldset class="formulaire__choix">
+                    <legend class="formulaire__legende">Objet</legend>
+                    <input class="formulaire__radio" type="radio" id="objet-rencontre" name="objet" value="rencontre" checked>
+                    <label class="formulaire__option" for="objet-rencontre">Réserver une rencontre</label>
+                    <input class="formulaire__radio" type="radio" id="objet-livre" name="objet" value="livre">
+                    <label class="formulaire__option" for="objet-livre">Commander un livre</label>
+                    <input class="formulaire__radio" type="radio" id="objet-club" name="objet" value="club">
+                    <label class="formulaire__option" for="objet-club">Club de lecture</label>
+                    <input class="formulaire__radio" type="radio" id="objet-autre" name="objet" value="autre">
+                    <label class="formulaire__option" for="objet-autre">Autre</label>
                 </fieldset>
             </details>
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-
-            <input type="checkbox" id="accord" name="accord" required>
-            <label for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
-
-            <button class="btn btn--primaire" type="submit">Envoyer le message</button>
+            <div class="formulaire__champ">
+                <label class="formulaire__label" for="message">Message</label>
+                <textarea class="formulaire__saisie formulaire__saisie--long" id="message" name="message" rows="5" required></textarea>
+            </div>
+            <div class="formulaire__accord">
+                <input class="formulaire__case" type="checkbox" id="accord" name="accord" required>
+                <label class="formulaire__mention" for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+            </div>
+            <button class="btn btn--primaire" type="submit">Envoyer le message<img src="/public/icones/fleche.svg" alt="" width="24" height="24"></button>
         </form>
-        <section>
+        <section class="page__bloc coordonnees">
             <h2>Nous trouver</h2>
-            <p>21 rue des Tilleuls, 25200 Montbéliard</p>
-            <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
-            <p>lire@librairie-marquepage.fr</p>
-            <p>03 53 01 00 88</p>
+            <p class="coordonnees__element"><img class="coordonnees__icone" src="/public/icones/lieu.svg" alt="" width="16" height="16">21 rue des Tilleuls, 25200 Montbéliard</p>
+            <p class="coordonnees__element"><img class="coordonnees__icone" src="/public/icones/horloge.svg" alt="" width="16" height="16">du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+            <p class="coordonnees__element"><img class="coordonnees__icone" src="/public/icones/courriel.svg" alt="" width="16" height="16">lire@librairie-marquepage.fr</p>
+            <p class="coordonnees__element"><img class="coordonnees__icone" src="/public/icones/telephone.svg" alt="" width="16" height="16">03 53 01 00 88</p>
+            <img class="coordonnees__plan" src="/public/images/plan-acces.svg" alt="Plan d’accès : Marque-Page se trouve rue des Tilleuls, près du parc." width="312" height="200">
         </section>
     </main>
     <footer class="pied">

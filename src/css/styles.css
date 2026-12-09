@@ -586,13 +586,15 @@ a {
   width: 100%;
 }
 
-.filtres__nom {
+.filtres__nom,
+.formulaire__nom {
   list-style: none;
   font-weight: 700;
   cursor: pointer;
 }
 
-.filtres__nom::after {
+.filtres__nom::after,
+.formulaire__nom::after {
   content: "▾";
   display: flex;
   justify-content: flex-end;
@@ -606,7 +608,8 @@ a {
   font-weight: 400;
 }
 
-.filtres__choix {
+.filtres__choix,
+.formulaire__choix {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -618,19 +621,22 @@ a {
   background-color: var(--couleur-surface);
 }
 
-.filtres__legende {
+.filtres__legende,
+.formulaire__legende {
   padding: 0 var(--espace-2xs);
   font-size: var(--texte-s);
   color: var(--couleur-texte-doux);
 }
 
-.filtres__radio {
+.filtres__radio,
+.formulaire__radio {
   width: 20px;
   height: 20px;
   margin: 0;
 }
 
-.filtres__option {
+.filtres__option,
+.formulaire__option {
   display: flex;
   align-items: center;
   flex: 1 0 calc(100% - 28px);
@@ -801,4 +807,96 @@ a {
   border-radius: var(--rayons-moyen);
   background-color: var(--couleur-surface-alt);
   color: var(--couleur-texte-doux);
+}
+
+/* Formulaire (contact) */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espace-l);
+}
+
+.formulaire__champ {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  gap: var(--espace-xs);
+}
+
+.formulaire__champ > * {
+  margin: 0;
+}
+
+.formulaire__label {
+  font-weight: 700;
+}
+
+.formulaire__saisie {
+  min-height: 48px;
+  padding: 0 var(--espace-m);
+  border: 2px solid var(--couleur-texte-doux);
+  border-radius: var(--rayons-moyen);
+  background-color: var(--couleur-surface);
+  font-family: var(--police-texte);
+  font-size: var(--texte-m);
+  color: var(--couleur-texte);
+}
+
+.formulaire__saisie--long {
+  height: 132px;
+  padding: var(--espace-s) var(--espace-m);
+}
+
+.formulaire__aide {
+  font-size: var(--texte-s);
+  color: var(--couleur-texte-doux);
+}
+
+.formulaire__objet {
+  align-self: stretch;
+}
+
+.formulaire__accord {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-s);
+}
+
+.formulaire__case {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+}
+
+.formulaire__mention {
+  font-size: var(--texte-s);
+}
+
+/* Coordonnées (contact) */
+.coordonnees {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-s);
+}
+
+.coordonnees > * {
+  margin: 0;
+}
+
+.coordonnees__element {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-xs);
+}
+
+.coordonnees__icone {
+  margin-top: var(--espace-2xs);
+}
+
+.coordonnees__plan {
+  display: block;
+  width: 100%;
+  margin-top: var(--espace-2xs);
 }
