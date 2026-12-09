@@ -154,8 +154,8 @@ a {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 48px;
-  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
   padding: 0;
   border: 0;
   border-radius: var(--rayons-petit);
@@ -286,7 +286,7 @@ a {
   color: var(--couleur-texte-doux);
 }
 
-.fil-ariane__element + .fil-ariane__element::before {
+.fil-ariane__element:has(.fil-ariane__lien)::after {
   content: "/";
   padding-inline: var(--espace-xs);
 }
@@ -345,7 +345,7 @@ a {
 .accroche {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-m);
   padding-top: var(--espace-xl);
   padding-bottom: var(--espace-2xl);
@@ -396,7 +396,7 @@ a {
 .carte__contenu {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-xs);
   padding: var(--espace-m) var(--espace-m) var(--espace-l);
 }
@@ -438,7 +438,7 @@ a {
 /* Carrousel (R112 TD 3) */
 .carrousel {
   display: flex;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-m);
   margin: 0;
   padding: 0;
@@ -463,8 +463,8 @@ a {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 48px;
-  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
   padding: 0;
   border: 2px solid var(--couleur-texte);
   border-radius: var(--rayons-pilule);
@@ -541,7 +541,7 @@ a {
 .club {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-m);
   padding-block: var(--espace-2xl);
 }
@@ -569,7 +569,7 @@ a {
 .filtres__groupe {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-m);
   margin: 0;
   padding: 0;
@@ -597,7 +597,7 @@ a {
 .formulaire__nom::after {
   content: "▾";
   display: flex;
-  justify-content: flex-end;
+  justify-content: end;
   align-items: center;
   min-height: 48px;
   margin-top: var(--espace-xs);
@@ -653,7 +653,7 @@ a {
 .fiche {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: start;
   padding-bottom: var(--espace-2xl);
 }
 
@@ -715,7 +715,7 @@ a {
 .galerie {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-xs);
 }
 
@@ -740,7 +740,7 @@ a {
 
 .programme__element {
   display: flex;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-s);
 }
 
@@ -813,7 +813,7 @@ a {
 .formulaire {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-l);
 }
 
@@ -844,7 +844,7 @@ a {
 }
 
 .formulaire__saisie--long {
-  height: 132px;
+  min-height: 132px;
   padding: var(--espace-s) var(--espace-m);
 }
 
@@ -887,7 +887,7 @@ a {
 
 .coordonnees__element {
   display: flex;
-  align-items: flex-start;
+  align-items: start;
   gap: var(--espace-xs);
 }
 
