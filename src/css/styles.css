@@ -662,7 +662,6 @@ a {
   display: flex;
   flex-direction: column;
   align-items: start;
-  padding-bottom: var(--espace-2xl);
 }
 
 .fiche__figure {
@@ -753,10 +752,6 @@ a {
 }
 
 /* Page simple (la librairie) */
-.page {
-  padding-bottom: var(--espace-2xl);
-}
-
 .page__bloc {
   display: flex;
   flex-direction: column;
@@ -970,4 +965,20 @@ a {
   .carrousel {
     scroll-behavior: auto;
   }
+}
+
+/* Séparateur ondulé (défi) */
+.vague {
+  display: block;
+  width: calc(100% + var(--espace-l) * 2);
+  height: auto;
+  margin-inline: calc(var(--espace-l) * -1);
+}
+
+.vague--espace {
+  margin-top: var(--espace-xl);
+}
+
+.vague--pied {
+  margin-top: var(--espace-2xl);
 }

@@ -21,6 +21,7 @@ Sources : le cours R111 (partie 03 « Formulaires et interactions natives » : �
 Pour le pied de page, j’ai ajouté des classes BEM, l’icône du logo et deux div pour regrouper les lignes comme dans la maquette. L’IA a remplacé ce pied de page sur toutes les pages.
 J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
 ## Le défi de ma charte
+Pour le défi « formes organiques », j’ai fait des images en arche (border-radius avec 4 valeurs : grand en haut, petit en bas) et des coins asymétriques sur les cartes, les filtres, les infos et la vidéo. Toutes les valeurs viennent des variables de la maquette. Les séparateurs ondulés  en SVG.
 
 ## L’accessibilité
 
