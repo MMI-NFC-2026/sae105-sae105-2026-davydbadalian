@@ -16,7 +16,10 @@
         <a class="entete__logo" href="/index.html"><img src="/public/icones/logo-livre.svg" alt="" width="24" height="24">Marque-Page</a>
         <button class="entete__bouton" type="button" popovertarget="menu" aria-label="Ouvrir le menu"><img src="/public/icones/menu.svg" alt="" width="24" height="24"></button>
         <nav class="menu" id="menu" popover aria-label="Navigation principale">
-            <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="/public/icones/fermer.svg" alt="" width="24" height="24"></button>
+            <div class="menu__haut">
+                <a class="entete__logo menu__logo" href="/index.html"><img src="/public/icones/logo-livre-clair.svg" alt="" width="24" height="24">Marque-Page</a>
+                <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="/public/icones/fermer.svg" alt="" width="24" height="24"></button>
+            </div>
             <ul class="menu__liste">
                 <li><a class="menu__lien" href="/index.html">Accueil</a></li>
                 <li><a class="menu__lien" href="/rencontres.html">Les rencontres</a></li>
@@ -77,22 +80,26 @@
             </ul>
         </section>
     </main>
-    <footer>
-        <p>Marque-Page</p>
-        <p>Librairie indépendante et café</p>
-        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
-        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
-        <p>Courriel : lire@librairie-marquepage.fr</p>
-        <p>Téléphone : 03 53 01 00 88</p>
-        <nav aria-label="Liens du pied de page">
-            <ul>
-                <li><a href="/rencontres.html">Les rencontres</a></li>
-                <li><a href="/la-librairie.html">La librairie</a></li>
-                <li><a href="/contact.html">Contact</a></li>
-                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+    <footer class="pied">
+        <p class="pied__logo"><img src="/public/icones/logo-livre-clair.svg" alt="" width="24" height="24">Marque-Page</p>
+        <div class="pied__bloc">
+            <p class="pied__nom">Librairie indépendante et café</p>
+            <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+            <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        </div>
+        <div class="pied__bloc">
+            <p>Courriel : lire@librairie-marquepage.fr</p>
+            <p>Téléphone : 03 53 01 00 88</p>
+        </div>
+        <nav class="pied__nav" aria-label="Liens du pied de page">
+            <ul class="pied__liste">
+                <li><a class="pied__lien" href="/rencontres.html">Les rencontres</a></li>
+                <li><a class="pied__lien" href="/la-librairie.html">La librairie</a></li>
+                <li><a class="pied__lien" href="/contact.html">Contact</a></li>
+                <li><a class="pied__lien" href="/mentions-legales.html">Mentions légales</a></li>
             </ul>
         </nav>
-        <p>© 2027 Marque-Page</p>
+        <p class="pied__copyright">© 2027 Marque-Page</p>
     </footer>
 </body>
 
