@@ -33,3 +33,21 @@ Ce que j’ai retenu : Le fil d’Ariane montre dans quelle partie du site je me
 **Ma question :** comment mettre une vidéo avec des sous-titres ? Les balises `video`, `source` et `track` ne sont pas dans le cours.
 
 **Ce que j’ai retenu :** `video` affiche le lecteur (avec `controls` pour les boutons lecture et volume). `source` indique le fichier vidéo et son format. `track` ajoute les sous-titres : un fichier `.vtt`, avec `kind="subtitles"`, la langue `srclang="fr"` et un nom `label`. Dans le cours, il y a seulement la règle CSS `img, video { max-width: 100%; height: auto; }`.
+
+
+
+
+**Ma question :** est-ce que mon site correspond bien à ma maquette et au contenu demandé ?
+
+**Ce que j’ai retenu :** j’ai envoyé toutes mes pages HTML à l’IA pour les vérifier et les comparer avec ma maquette Figma et le fichier CONTENU.md. Elle a trouvé des erreurs, que j’ai corrigées avec son aide :
+- dans la maquette Figma, le lien « Mentions légales » manquait dans le menu : je l’ai ajouté ;
+- dans le HTML, le lien « Accueil » manquait dans le menu : je l’ai ajouté sur chaque page ;
+- le titre des livres n’était pas toujours balisé avec `cite` : je l’ai ajouté ;
+- une balise `section` n’était pas fermée et une ligne était en trop dans la page Hélène Varenne : je les ai corrigées.
+
+Maintenant, la maquette et le site ont le même menu de 5 liens et les mêmes textes.
+
+**Ce que j’ai vérifié moi-même :** le menu dans Figma, le menu des 8 pages HTML, les textes de CONTENU.md et validator.w3.org.
+
+
+J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vérifié toutes les informations qu’elle m’a données avec le cours afin de respecter les consignes.
