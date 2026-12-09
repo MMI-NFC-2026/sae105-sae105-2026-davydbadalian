@@ -737,3 +737,68 @@ a {
   align-items: flex-start;
   gap: var(--espace-s);
 }
+
+/* Page simple (la librairie) */
+.page {
+  padding-bottom: var(--espace-2xl);
+}
+
+.page__bloc {
+  margin-top: var(--espace-xl);
+}
+
+/* Vidéo */
+.video {
+  display: block;
+  width: 100%;
+  border-radius: var(--rayons-grand) var(--rayons-petit) var(--rayons-grand) var(--rayons-petit);
+  background-color: var(--couleur-surface-sombre);
+}
+
+/* Équipe */
+.equipe {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-m);
+  margin: 0;
+  padding: 0;
+}
+
+.equipe__membre {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-2xs);
+}
+
+.equipe__membre > * {
+  margin: 0;
+}
+
+.equipe__nom {
+  font-weight: 700;
+}
+
+.equipe__role {
+  color: var(--couleur-texte-doux);
+}
+
+/* Partenaires */
+.partenaires {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espace-m) var(--espace-s);
+  margin: 0;
+  padding: 0;
+}
+
+.partenaires__nom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: calc((100% - var(--espace-s)) / 2);
+  min-height: 72px;
+  padding: var(--espace-xs);
+  border-radius: var(--rayons-moyen);
+  background-color: var(--couleur-surface-alt);
+  color: var(--couleur-texte-doux);
+}
