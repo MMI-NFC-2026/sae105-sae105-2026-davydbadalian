@@ -60,6 +60,9 @@
   /* polices */
   --police-titre: "Nunito", system-ui, sans-serif;
   --police-texte: "Nunito Sans", system-ui, sans-serif;
+
+  /* mouvement */
+  --duree: 200ms;
 }
 
 /* ===== Base ===== */
@@ -923,4 +926,43 @@ a {
 .erreur__recherche {
   align-self: stretch;
   margin-bottom: var(--espace-xl);
+}
+
+/* ===== États (survol, focus, clic) ===== */
+.btn,
+.carrousel__bouton {
+  transition: transform var(--duree) ease-in-out;
+}
+
+.btn:hover,
+.carrousel__bouton:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active,
+.carrousel__bouton:active {
+  transform: scale(0.97);
+}
+
+.menu__lien:hover,
+.pied__lien:hover,
+.carte__lien:hover,
+.entete__logo:hover {
+  text-decoration: underline;
+}
+
+.formulaire__saisie:hover {
+  border-color: var(--couleur-texte);
+}
+
+/* ===== Mouvement réduit ===== */
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .carrousel__bouton {
+    transition: none;
+  }
+
+  .carrousel {
+    scroll-behavior: auto;
+  }
 }
