@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les rencontres de l’hiver – Marque-Page</title>
+    <meta name="description"
+        content="Le programme de l’hiver à Marque-Page : rencontres d’auteurs, clubs de lecture, lectures pour les enfants et ateliers.">
+    <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <a href="/index.html">Marque-Page</a>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="/rencontres.html">Les rencontres</a></li>
+                <li><a href="/la-librairie.html">La librairie</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="/index.html">Accueil</a></li>
+                <li>Les rencontres</li>
+            </ol>
+        </nav>
+        <h1>Les rencontres de l’hiver</h1>
+        <p>Rencontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les
+            rencontres ont lieu dans la salle du fond, accessible en fauteuil.</p>
+        <form>
+            <fieldset>
+                <legend>Filtrer les rencontres</legend>
+                <details name="filtres">
+                    <summary>Type</summary>
+                    <fieldset>
+                        <legend>Type</legend>
+                        <input type="radio" id="type-tous" name="type" value="tous" checked>
+                        <label for="type-tous">Tous</label>
+                        <input type="radio" id="type-rencontre" name="type" value="rencontre">
+                        <label for="type-rencontre">Rencontre</label>
+                        <input type="radio" id="type-club" name="type" value="club">
+                        <label for="type-club">Club de lecture</label>
+                        <input type="radio" id="type-jeunesse" name="type" value="jeunesse">
+                        <label for="type-jeunesse">Lecture jeunesse</label>
+                        <input type="radio" id="type-atelier" name="type" value="atelier">
+                        <label for="type-atelier">Atelier</label>
+                    </fieldset>
+                </details>
+                <details name="filtres">
+                    <summary>Mois</summary>
+                    <fieldset>
+                        <legend>Mois</legend>
+                        <input type="radio" id="mois-janvier" name="mois" value="2027-01" checked>
+                        <label for="mois-janvier">Janvier 2027</label>
+                        <input type="radio" id="mois-fevrier" name="mois" value="2027-02">
+                        <label for="mois-fevrier">Février 2027</label>
+                    </fieldset>
+                </details>
+                <button type="submit">Filtrer</button>
+            </fieldset>
+        </form>
+        <p>6 rendez-vous cet hiver</p>
+        <ul>
+            <li>
+                <article>
+                    <img src="/public/img/item-1-rencontre-avec-helene-varenne.webp"
+                        alt="Une pile de romans neufs sur une table." width="780" height="520">
+                    <p>Rencontre</p>
+                    <h2><a href="/rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h2>
+                    <p><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
+                    <p>Sur réservation · 40 places</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="/public/img/item-2-club-de-lecture-premiers-romans.webp"
+                        alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520">
+                    <p>Club de lecture</p>
+                    <h2><a href="/club-premiers-romans.html">Club de lecture : premiers romans</a></h2>
+                    <p><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time></p>
+                    <p>Entrée libre · 15 places</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="/public/img/item-3-contes-au-coin-du-feu.webp"
+                        alt="Un album illustré ouvert, des mains d’enfant." width="780" height="518">
+                    <p>Lecture jeunesse</p>
+                    <h2>Contes au coin du feu</h2>
+                    <p><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time></p>
+                    <p>Dès 4 ans · gratuit</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="/public/img/item-4-rencontre-avec-samuel-kerbrat.webp"
+                        alt="Une table de dédicace, un stylo et un livre." width="780" height="520">
+                    <p>Rencontre</p>
+                    <h2>Rencontre avec Samuel Kerbrat</h2>
+                    <p><time datetime="2027-01-23T17:00">Sam. 23 janv. · 17 h</time></p>
+                    <p>Sur réservation · 40 places</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="/public/img/item-5-club-de-lecture-polars.webp"
+                        alt="Un roman policier et une tasse de café." width="780" height="585">
+                    <p>Club de lecture</p>
+                    <h2>Club de lecture : polars</h2>
+                    <p><time datetime="2027-01-26T18:30">Mar. 26 janv. · 18 h 30</time></p>
+                    <p>Entrée libre · 15 places</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="/public/img/item-6-atelier-d-ecriture.webp"
+                        alt="Un carnet et un stylo sur une table en bois." width="780" height="520">
+                    <p>Atelier</p>
+                    <h2>Atelier d’écriture : la nouvelle</h2>
+                    <p><time datetime="2027-02-06T10:00">Sam. 6 févr. · 10 h</time></p>
+                    <p>Sur réservation · 10 places · 15 €</p>
+                </article>
+            </li>
+        </ul>
+    </main>
+    <footer>
+        <p>Marque-Page</p>
+        <p>Librairie indépendante et café</p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        <p>Courriel : lire@librairie-marquepage.fr</p>
+        <p>Téléphone : 03 53 01 00 88</p>
+        <nav aria-label="Liens du pied de page">
+            <ul>
+                <li><a href="/rencontres.html">Les rencontres</a></li>
+                <li><a href="/la-librairie.html">La librairie</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+        <p>© 2027 Marque-Page</p>
+    </footer>
+</body>
+
+</html>
