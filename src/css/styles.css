@@ -212,6 +212,11 @@ a {
   text-decoration: none;
 }
 
+/* page courante : couleur accent-doux, comme dans la maquette */
+.menu__lien[aria-current="page"] {
+  color: var(--couleur-accent-doux);
+}
+
 /* Pied de page */
 .pied {
   display: flex;
