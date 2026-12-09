@@ -11,15 +11,17 @@
 </head>
 
 <body>
-    <header>
-        <a href="/index.html"><img src="/public/icones/logo-livre.svg" alt="" width="24" height="24">Marque-Page</a>
-        <nav aria-label="Navigation principale">
-            <ul>
-                <li><a href="/index.html">Accueil</a></li>
-                <li><a href="/rencontres.html">Les rencontres</a></li>
-                <li><a href="/la-librairie.html">La librairie</a></li>
-                <li><a href="/contact.html">Contact</a></li>
-                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+    <header class="entete">
+        <a class="entete__logo" href="/index.html"><img src="/public/icones/logo-livre.svg" alt="" width="24" height="24">Marque-Page</a>
+        <button class="entete__bouton" type="button" popovertarget="menu" aria-label="Ouvrir le menu"><img src="/public/icones/menu.svg" alt="" width="24" height="24"></button>
+        <nav class="menu" id="menu" popover aria-label="Navigation principale">
+            <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="/public/icones/fermer.svg" alt="" width="24" height="24"></button>
+            <ul class="menu__liste">
+                <li><a class="menu__lien" href="/index.html">Accueil</a></li>
+                <li><a class="menu__lien" href="/rencontres.html">Les rencontres</a></li>
+                <li><a class="menu__lien" href="/la-librairie.html">La librairie</a></li>
+                <li><a class="menu__lien" href="/contact.html">Contact</a></li>
+                <li><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
             </ul>
         </nav>
     </header>

@@ -125,3 +125,82 @@ p {
 a {
   color: var(--couleur-accent);
 }
+
+/* ===== Blocs ===== */
+
+/* En-tête */
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 4rem;
+  padding: 0 var(--espace-s) 0 var(--espace-l);
+  background-color: var(--couleur-surface);
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.entete__logo {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-xs);
+  min-height: 44px;
+  font-family: var(--police-titre);
+  font-size: var(--texte-l);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--couleur-texte);
+  text-decoration: none;
+}
+
+.entete__bouton,
+.menu__fermer {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--rayons-petit);
+  background: none;
+  cursor: pointer;
+}
+
+/* Menu (popover) */
+.menu {
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--espace-xs) var(--espace-s) var(--espace-2xl) var(--espace-l);
+  border: 0;
+  background-color: var(--couleur-surface-sombre);
+  color: var(--couleur-texte-inverse);
+}
+
+.menu__fermer {
+  margin-left: auto;
+}
+
+.menu__liste {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-s);
+  margin: var(--espace-xl) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu__lien {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--police-titre);
+  font-size: var(--texte-2xl);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--couleur-texte-inverse);
+  text-decoration: none;
+}
