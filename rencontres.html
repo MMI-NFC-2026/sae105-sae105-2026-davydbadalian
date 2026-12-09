@@ -25,7 +25,6 @@
                 <li><a class="menu__lien" href="/rencontres.html">Les rencontres</a></li>
                 <li><a class="menu__lien" href="/la-librairie.html">La librairie</a></li>
                 <li><a class="menu__lien" href="/contact.html">Contact</a></li>
-                <li><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
             </ul>
         </nav>
     </header>
@@ -37,41 +36,41 @@
             </ol>
         </nav>
         <h1>Les rencontres de l’hiver</h1>
-        <p>Rencontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les
+        <p class="chapo">Rencontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les
             rencontres ont lieu dans la salle du fond, accessible en fauteuil.</p>
-        <form>
-            <fieldset>
-                <legend>Filtrer les rencontres</legend>
-                <details name="filtres">
-                    <summary>Type</summary>
-                    <fieldset>
-                        <legend>Type</legend>
-                        <input type="radio" id="type-tous" name="type" value="tous" checked>
-                        <label for="type-tous">Tous</label>
-                        <input type="radio" id="type-rencontre" name="type" value="rencontre">
-                        <label for="type-rencontre">Rencontre</label>
-                        <input type="radio" id="type-club" name="type" value="club">
-                        <label for="type-club">Club de lecture</label>
-                        <input type="radio" id="type-jeunesse" name="type" value="jeunesse">
-                        <label for="type-jeunesse">Lecture jeunesse</label>
-                        <input type="radio" id="type-atelier" name="type" value="atelier">
-                        <label for="type-atelier">Atelier</label>
+        <form class="filtres">
+            <fieldset class="filtres__groupe">
+                <legend class="filtres__titre">Filtrer les rencontres</legend>
+                <details class="filtres__champ" name="filtres">
+                    <summary class="filtres__nom">Type</summary>
+                    <fieldset class="filtres__choix">
+                        <legend class="filtres__legende">Type</legend>
+                        <input class="filtres__radio" type="radio" id="type-tous" name="type" value="tous" checked>
+                        <label class="filtres__option" for="type-tous">Tous</label>
+                        <input class="filtres__radio" type="radio" id="type-rencontre" name="type" value="rencontre">
+                        <label class="filtres__option" for="type-rencontre">Rencontre</label>
+                        <input class="filtres__radio" type="radio" id="type-club" name="type" value="club">
+                        <label class="filtres__option" for="type-club">Club de lecture</label>
+                        <input class="filtres__radio" type="radio" id="type-jeunesse" name="type" value="jeunesse">
+                        <label class="filtres__option" for="type-jeunesse">Lecture jeunesse</label>
+                        <input class="filtres__radio" type="radio" id="type-atelier" name="type" value="atelier">
+                        <label class="filtres__option" for="type-atelier">Atelier</label>
                     </fieldset>
                 </details>
-                <details name="filtres">
-                    <summary>Mois</summary>
-                    <fieldset>
-                        <legend>Mois</legend>
-                        <input type="radio" id="mois-janvier" name="mois" value="2027-01" checked>
-                        <label for="mois-janvier">Janvier 2027</label>
-                        <input type="radio" id="mois-fevrier" name="mois" value="2027-02">
-                        <label for="mois-fevrier">Février 2027</label>
+                <details class="filtres__champ" name="filtres">
+                    <summary class="filtres__nom">Mois</summary>
+                    <fieldset class="filtres__choix">
+                        <legend class="filtres__legende">Mois</legend>
+                        <input class="filtres__radio" type="radio" id="mois-janvier" name="mois" value="2027-01" checked>
+                        <label class="filtres__option" for="mois-janvier">Janvier 2027</label>
+                        <input class="filtres__radio" type="radio" id="mois-fevrier" name="mois" value="2027-02">
+                        <label class="filtres__option" for="mois-fevrier">Février 2027</label>
                     </fieldset>
                 </details>
-                <button class="btn btn--primaire" type="submit">Filtrer</button>
+                <button class="btn btn--primaire" type="submit">Filtrer<img src="/public/icones/fleche.svg" alt="" width="24" height="24"></button>
             </fieldset>
         </form>
-        <p>6 rendez-vous cet hiver</p>
+        <p class="compteur">6 rendez-vous cet hiver</p>
         <ul class="cartes">
             <li>
                 <article class="carte">

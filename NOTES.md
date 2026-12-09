@@ -3,13 +3,17 @@
 Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
 
 ## La maquette
-Ajout du lien « Mentions légales » dans le menu, pour avoir le même menu que le site.
+J’ai d’abord ajouté « Mentions légales » dans le menu, puis je l’ai enlevé du menu de la maquette et du site : ce lien reste seulement dans le pied de page. Le menu a maintenant 4 liens.
 ## Le HTML
 Qu’est-ce que « Effort » dans Squoosh ?
 Le temps de compression : il ne change pas la qualité, seulement un peu le poids.	
 J’ai vérifié toutes les pages avec les validateurs du W3C.
 J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
 ## Le CSS
+
+L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour comprendre à quoi sert chaque partie.
+
+
  **Le menu popover :** pour le menu mobile, j’ai utilisé les attributs `popover` et `popovertarget`, sans JavaScript. Le bouton ☰ ouvre le menu, le bouton ✕ le ferme
 
 Sources : le cours R111 (partie 03 « Formulaires et interactions natives » : « popover + popovertarget (menu mobile !) »), le TD 2 de R112 « Menu POPOVER pour mobile », et la page MDN 
@@ -47,12 +51,12 @@ Ce que j’ai retenu : Le fil d’Ariane montre dans quelle partie du site je me
 **Ma question :** est-ce que mon site correspond bien à ma maquette et au contenu demandé ?
 
 **Ce que j’ai retenu :** j’ai envoyé toutes mes pages HTML à l’IA pour les vérifier et les comparer avec ma maquette Figma et le fichier CONTENU.md. Elle a trouvé des erreurs, que j’ai corrigées avec son aide :
-- dans la maquette Figma, le lien « Mentions légales » manquait dans le menu : je l’ai ajouté ;
+- dans la maquette Figma, le lien « Mentions légales » manquait dans le menu : je l’ai ajouté, puis je l’ai enlevé, car ce lien a sa place dans le pied de page ;
 - dans le HTML, le lien « Accueil » manquait dans le menu : je l’ai ajouté sur chaque page ;
 - le titre des livres n’était pas toujours balisé avec `cite` : je l’ai ajouté ;
 - une balise `section` n’était pas fermée et une ligne était en trop dans la page Hélène Varenne : je les ai corrigées.
 
-Maintenant, la maquette et le site ont le même menu de 5 liens et les mêmes textes.
+Maintenant, la maquette et le site ont le même menu de 4 liens et les mêmes textes. « Mentions légales » est seulement dans le pied de page.
 
 **Ce que j’ai vérifié moi-même :** le menu dans Figma, le menu des 8 pages HTML, les textes de CONTENU.md et validator.w3.org.
 
@@ -61,3 +65,10 @@ J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vér
 
 Pour le pied de page, j’ai ajouté des classes BEM, l’icône du logo et deux div pour regrouper les lignes comme dans la maquette. L’IA a remplacé ce pied de page sur toutes les pages.
 J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
+L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour comprendre à quoi sert chaque partie.
+
+**Ma question :** comment enlever le point après les numéros des étapes « 1. ?
+
+**Ce que j’ai retenu :** le point est ajouté par le navigateur. Je garde la liste ol, car les étapes ont un ordre. En CSS, j’utilise ::marker avec content: counter(list-item) pour afficher le numéro sans point. ::marker n’est pas dans le cours.
+
+**Ce que j’ai vérifié :** sur le téléphone, les étapes affichent « 1 », « 2 », « 3 » sans point.

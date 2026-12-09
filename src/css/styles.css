@@ -154,8 +154,9 @@ a {
 
 .entete__bouton,
 .menu__fermer {
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 48px;
   height: 48px;
   padding: 0;
@@ -397,8 +398,6 @@ a {
 .carte__image {
   display: block;
   width: 100%;
-  aspect-ratio: 310 / 176;
-  object-fit: cover;
 }
 
 .carte__contenu {
@@ -451,7 +450,7 @@ a {
   margin: 0;
   padding: 0;
   list-style: none;
-  overflow-x: scroll;
+  overflow: scroll;
   scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
 }
@@ -468,8 +467,9 @@ a {
 }
 
 .carrousel__bouton {
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 48px;
   height: 48px;
   padding: 0;
@@ -477,4 +477,176 @@ a {
   border-radius: var(--rayons-pilule);
   background-color: var(--couleur-surface);
   cursor: pointer;
+}
+
+/* Étapes (accueil) */
+.etapes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-l);
+  padding-block: var(--espace-2xl);
+}
+
+.etapes > *,
+.etapes__etape > * {
+  margin: 0;
+}
+
+.etapes__liste {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-l);
+  margin: 0;
+  padding-left: var(--espace-xl);
+}
+
+.etapes__etape {
+  padding-left: var(--espace-xs);
+}
+
+
+.etapes__titre {
+  margin-bottom: var(--espace-2xs);
+  font-size: var(--texte-l);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.etapes__texte {
+  color: var(--couleur-texte-doux);
+}
+
+/* Témoignage (accueil) */
+.temoignage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-m);
+  margin: 0 calc(var(--espace-l) * -1);
+  padding: var(--espace-2xl) var(--espace-l);
+  background-color: var(--couleur-surface-sombre);
+  color: var(--couleur-texte-inverse);
+}
+
+.temoignage__citation {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: var(--texte-xl);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.temoignage__citation > * {
+  margin: 0;
+}
+
+.temoignage__auteur {
+  font-weight: 700;
+  color: var(--couleur-accent-doux);
+}
+
+/* Club (accueil) */
+.club {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espace-m);
+  padding-block: var(--espace-2xl);
+}
+
+.club > * {
+  margin: 0;
+}
+
+/* Chapô (début des pages) */
+.chapo {
+  margin-bottom: var(--espace-xl);
+  font-size: var(--texte-l);
+  line-height: 1.45;
+  color: var(--couleur-texte-doux);
+}
+
+/* Filtres (rencontres) */
+.filtres {
+  margin-bottom: var(--espace-xl);
+  padding: var(--espace-l);
+  border-radius: var(--rayons-grand) var(--rayons-petit) var(--rayons-grand) var(--rayons-petit);
+  background-color: var(--couleur-surface-alt);
+}
+
+.filtres__groupe {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espace-m);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filtres__titre {
+  margin-bottom: var(--espace-m);
+  padding: 0;
+  font-weight: 700;
+}
+
+.filtres__champ {
+  width: 100%;
+}
+
+.filtres__nom {
+  list-style: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filtres__nom::after {
+  content: "▾";
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 48px;
+  margin-top: var(--espace-xs);
+  padding: 0 var(--espace-m);
+  border: 2px solid var(--couleur-texte-doux);
+  border-radius: var(--rayons-moyen);
+  background-color: var(--couleur-surface);
+  font-weight: 400;
+}
+
+.filtres__choix {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--espace-xs);
+  margin: var(--espace-xs) 0 0;
+  padding: var(--espace-xs) var(--espace-m);
+  border: 2px solid var(--couleur-bordure);
+  border-radius: var(--rayons-moyen);
+  background-color: var(--couleur-surface);
+}
+
+.filtres__legende {
+  padding: 0 var(--espace-2xs);
+  font-size: var(--texte-s);
+  color: var(--couleur-texte-doux);
+}
+
+.filtres__radio {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+
+.filtres__option {
+  display: flex;
+  align-items: center;
+  flex: 1 0 calc(100% - 28px);
+  min-height: 44px;
+}
+
+/* Compteur (rencontres) */
+.compteur {
+  margin-bottom: var(--espace-l);
+  font-weight: 700;
 }
