@@ -76,3 +76,7 @@ L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour 
 
 
 **Les vagues sur iPhone :** un trait clair apparaissait sous les vagues. Le composant Figma avait un fond sous la vague, et sur un écran plus large les blocs ne tombent pas sur des pixels entiers. J’ai séparé le fond de la vague dans Figma, j’ai exporté le SVG à nouveau et j’ai ajouté une marge négative de 1 px. L’IA m’a expliqué la cause. Le trait a disparu.
+
+
+
+Je n’ai pas trouvé sur Pexels de vidéo de rencontre d’auteur avec du son. Les sous-titres sont donc générés par l’IA : ces paroles sont inventées. La personne dans la vidéo ne les a pas dites.
