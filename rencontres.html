@@ -41,32 +41,23 @@
         <form class="filtres">
             <fieldset class="filtres__groupe">
                 <legend class="filtres__titre">Filtrer les rencontres</legend>
-                <details class="filtres__champ" name="filtres">
-                    <summary class="filtres__nom">Type</summary>
-                    <fieldset class="filtres__choix">
-                        <legend class="filtres__legende">Type</legend>
-                        <input class="filtres__radio" type="radio" id="type-tous" name="type" value="tous" checked>
-                        <label class="filtres__option" for="type-tous">Tous</label>
-                        <input class="filtres__radio" type="radio" id="type-rencontre" name="type" value="rencontre">
-                        <label class="filtres__option" for="type-rencontre">Rencontre</label>
-                        <input class="filtres__radio" type="radio" id="type-club" name="type" value="club">
-                        <label class="filtres__option" for="type-club">Club de lecture</label>
-                        <input class="filtres__radio" type="radio" id="type-jeunesse" name="type" value="jeunesse">
-                        <label class="filtres__option" for="type-jeunesse">Lecture jeunesse</label>
-                        <input class="filtres__radio" type="radio" id="type-atelier" name="type" value="atelier">
-                        <label class="filtres__option" for="type-atelier">Atelier</label>
-                    </fieldset>
-                </details>
-                <details class="filtres__champ" name="filtres">
-                    <summary class="filtres__nom">Mois</summary>
-                    <fieldset class="filtres__choix">
-                        <legend class="filtres__legende">Mois</legend>
-                        <input class="filtres__radio" type="radio" id="mois-janvier" name="mois" value="2027-01" checked>
-                        <label class="filtres__option" for="mois-janvier">Janvier 2027</label>
-                        <input class="filtres__radio" type="radio" id="mois-fevrier" name="mois" value="2027-02">
-                        <label class="filtres__option" for="mois-fevrier">Février 2027</label>
-                    </fieldset>
-                </details>
+                <div class="filtres__champ">
+                    <label class="filtres__label" for="type">Type</label>
+                    <select class="filtres__liste" id="type" name="type">
+                        <option value="tous">Tous</option>
+                        <option value="rencontre">Rencontre</option>
+                        <option value="club">Club de lecture</option>
+                        <option value="jeunesse">Lecture jeunesse</option>
+                        <option value="atelier">Atelier</option>
+                    </select>
+                </div>
+                <div class="filtres__champ">
+                    <label class="filtres__label" for="mois">Mois</label>
+                    <select class="filtres__liste" id="mois" name="mois">
+                        <option value="2027-01">Janvier 2027</option>
+                        <option value="2027-02">Février 2027</option>
+                    </select>
+                </div>
                 <button class="btn btn--primaire" type="submit">Filtrer<img src="/public/icones/fleche.svg" alt="" width="24" height="24"></button>
             </fieldset>
         </form>

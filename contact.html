@@ -52,20 +52,13 @@
                 <input class="formulaire__saisie" type="tel" id="telephone" name="telephone" autocomplete="tel">
             </div>
             <div class="formulaire__champ">
-                <details class="formulaire__objet">
-                    <summary class="formulaire__nom" aria-describedby="aide-objet">Objet</summary>
-                    <fieldset class="formulaire__choix">
-                        <legend class="formulaire__legende">Objet</legend>
-                        <input class="formulaire__radio" type="radio" id="objet-rencontre" name="objet" value="rencontre" checked>
-                        <label class="formulaire__option" for="objet-rencontre">Réserver une rencontre</label>
-                        <input class="formulaire__radio" type="radio" id="objet-livre" name="objet" value="livre">
-                        <label class="formulaire__option" for="objet-livre">Commander un livre</label>
-                        <input class="formulaire__radio" type="radio" id="objet-club" name="objet" value="club">
-                        <label class="formulaire__option" for="objet-club">Club de lecture</label>
-                        <input class="formulaire__radio" type="radio" id="objet-autre" name="objet" value="autre">
-                        <label class="formulaire__option" for="objet-autre">Autre</label>
-                    </fieldset>
-                </details>
+                <label class="formulaire__label" for="objet">Objet</label>
+                <select class="formulaire__saisie" id="objet" name="objet" aria-describedby="aide-objet">
+                    <option value="rencontre">Réserver une rencontre</option>
+                    <option value="livre">Commander un livre</option>
+                    <option value="club">Club de lecture</option>
+                    <option value="autre">Autre</option>
+                </select>
                 <p class="formulaire__aide" id="aide-objet">Réserver une rencontre · Commander un livre · Club de lecture · Autre</p>
             </div>
             <div class="formulaire__champ">

@@ -600,64 +600,25 @@ a {
 }
 
 .filtres__champ {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-xs);
   width: 100%;
 }
 
-.filtres__nom,
-.formulaire__nom {
-  list-style: none;
+.filtres__label {
   font-weight: 700;
-  cursor: pointer;
 }
 
-.filtres__nom::after,
-.formulaire__nom::after {
-  content: "▾";
-  display: flex;
-  justify-content: end;
-  align-items: center;
+.filtres__liste {
   min-height: 48px;
-  margin-top: var(--espace-xs);
   padding: 0 var(--espace-m);
   border: 2px solid var(--couleur-texte-doux);
   border-radius: var(--rayons-moyen);
   background-color: var(--couleur-surface);
-  font-weight: 400;
-}
-
-.filtres__choix,
-.formulaire__choix {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0 var(--espace-xs);
-  margin: var(--espace-xs) 0 0;
-  padding: var(--espace-xs) var(--espace-m);
-  border: 2px solid var(--couleur-bordure);
-  border-radius: var(--rayons-moyen);
-  background-color: var(--couleur-surface);
-}
-
-.filtres__legende,
-.formulaire__legende {
-  padding: 0 var(--espace-2xs);
-  font-size: var(--texte-s);
-  color: var(--couleur-texte-doux);
-}
-
-.filtres__radio,
-.formulaire__radio {
-  width: 20px;
-  height: 20px;
-  margin: 0;
-}
-
-.filtres__option,
-.formulaire__option {
-  display: flex;
-  align-items: center;
-  flex: 1 0 calc(100% - 28px);
-  min-height: 44px;
+  font-family: var(--police-texte);
+  font-size: var(--texte-m);
+  color: var(--couleur-texte);
 }
 
 /* Compteur (rencontres) */
@@ -901,10 +862,6 @@ a {
   color: var(--couleur-texte-doux);
 }
 
-.formulaire__objet {
-  align-self: stretch;
-}
-
 .formulaire__accord {
   display: flex;
   align-items: center;
@@ -991,6 +948,17 @@ a {
 
 .formulaire__saisie:hover {
   border-color: var(--couleur-texte);
+}
+
+/* Focus : toujours visible (R111) */
+:focus-visible {
+  outline: 2px solid var(--couleur-texte);
+  outline-offset: 2px;
+}
+
+/* Sur le pied de page sombre, le focus est clair */
+.pied :focus-visible {
+  outline-color: var(--couleur-texte-inverse);
 }
 
 /* ===== Mouvement réduit ===== */

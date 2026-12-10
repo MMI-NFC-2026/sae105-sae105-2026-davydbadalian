@@ -30,6 +30,7 @@ Pour les personnes qui ont activé « réduire les animations », les animations
 La vidéo a des sous-titres (track)
 Les photos ont un alt qui décrit l’image ; les icônes décoratives ont alt=""
 Les boutons et les champs font au moins 48 × 48 px.
+J’ai ajouté un style :focus-visible pour tout le site : un contour de la couleur du texte, avec un petit espace. Sur le pied de page sombre, le contour est clair. Comme ça, on voit toujours où on est avec la touche Tab.
 
 ## Le poids des pages
 
