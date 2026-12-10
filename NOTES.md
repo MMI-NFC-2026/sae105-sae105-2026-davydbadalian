@@ -73,3 +73,6 @@ L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour 
 **Ce que j’ai retenu :** le point est ajouté par le navigateur. Je garde la liste ol, car les étapes ont un ordre. En CSS, j’utilise ::marker avec content: counter(list-item) pour afficher le numéro sans point. ::marker n’est pas dans le cours.
 
 **Ce que j’ai vérifié :** sur le téléphone, les étapes affichent « 1 », « 2 », « 3 » sans point.
+
+
+**Les vagues sur iPhone :** un trait clair apparaissait sous les vagues. Le composant Figma avait un fond sous la vague, et sur un écran plus large les blocs ne tombent pas sur des pixels entiers. J’ai séparé le fond de la vague dans Figma, j’ai exporté le SVG à nouveau et j’ai ajouté une marge négative de 1 px. L’IA m’a expliqué la cause. Le trait a disparu.
