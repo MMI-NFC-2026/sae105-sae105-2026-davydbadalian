@@ -45,12 +45,12 @@
   --espace-l: 1.5rem;
   --espace-xl: 2.5rem;
   --espace-2xl: 4rem;
-  --rayons-petit: 0.25rem;
-  --rayons-moyen: 0.5rem;
-  --rayons-grand: 2rem;
-  --rayons-arche-petite: 4.75rem;
-  --rayons-arche: 9.75rem;
-  --rayons-pilule: 62.4375rem;
+  --rayons-petit: 4px;
+  --rayons-moyen: 8px;
+  --rayons-grand: 32px;
+  --rayons-arche-petite: 76px;
+  --rayons-arche: 156px;
+  --rayons-pilule: 999px;
   --texte-s: 0.875rem;
   --texte-m: 1.0625rem;
   --texte-l: 1.25rem;
@@ -289,6 +289,22 @@ a {
   font-size: var(--texte-s);
   line-height: 1.45;
   color: var(--couleur-accent-doux);
+}
+
+/* Séparateur ondulé (défi) */
+.vague {
+  display: block;
+  width: calc(100% + var(--espace-l) * 2);
+  height: auto;
+  margin: -1px calc(var(--espace-l) * -1);   /* -1px : la vague recouvre le bord des blocs voisins */
+}
+
+.vague--espace {
+  margin-top: var(--espace-xl);
+}
+
+.vague--pied {
+  margin-top: var(--espace-2xl);
 }
 
 /* Fil d'Ariane */
@@ -985,20 +1001,4 @@ a {
   .carrousel {
     scroll-behavior: auto;
   }
-}
-
-/* Séparateur ondulé (défi) */
-.vague {
-  display: block;
-  width: calc(100% + var(--espace-l) * 2);
-  height: auto;
-  margin: -1px calc(var(--espace-l) * -1);   /* -1px : la vague recouvre le bord des blocs voisins */
-}
-
-.vague--espace {
-  margin-top: var(--espace-xl);
-}
-
-.vague--pied {
-  margin-top: var(--espace-2xl);
 }
