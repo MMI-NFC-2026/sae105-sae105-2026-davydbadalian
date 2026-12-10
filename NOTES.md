@@ -32,7 +32,7 @@ La vidéo a des sous-titres (track)
 Les photos ont un alt qui décrit l’image ; les icônes décoratives ont alt=""
 Les boutons et les champs font au moins 48 × 48 px.
 J’ai ajouté un style :focus-visible pour tout le site : un contour de la couleur du texte, avec un petit espace. Sur le pied de page sombre, le contour est clair. Comme ça, on voit toujours où on est avec la touche Tab.
-
+Dans le menu, la page courante n’est pas signalée que par la couleur : elle est aussi soulignée par un trait arrondi, comme le demande la note de la maquette. aria-current="page" l’annonce aux lecteurs d’écran.
 ## Le poids des pages
 Les photos sont en WebP et pèsent toutes moins de 200 Ko. Les logos et les icônes sont en SVG.
 Poids de chaque page (HTML, CSS, JS, polices et images) :

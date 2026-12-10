@@ -194,6 +194,7 @@ a {
 .menu__liste {
   display: flex;
   flex-direction: column;
+  align-items: start;
   gap: var(--espace-s);
   margin: var(--espace-xl) 0 0;
   padding: 0;
@@ -212,9 +213,22 @@ a {
   text-decoration: none;
 }
 
-/* page courante : couleur accent-doux, comme dans la maquette */
+/* page courante : couleur accent-doux et soulignée, comme dans la maquette */
 .menu__lien[aria-current="page"] {
+  position: relative;
   color: var(--couleur-accent-doux);
+}
+
+/* trait arrondi sous le lien, un peu plus long que le mot */
+.menu__lien[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  bottom: 1px;
+  left: 0;
+  width: calc(100% + 4px);
+  height: 3px;
+  border-radius: var(--rayons-pilule);
+  background-color: var(--couleur-surface);
 }
 
 /* Pied de page */
