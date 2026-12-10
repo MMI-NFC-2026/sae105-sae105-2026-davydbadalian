@@ -5,10 +5,10 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 ## La maquette
 J’ai d’abord ajouté « Mentions légales » dans le menu, puis je l’ai enlevé du menu de la maquette et du site : ce lien reste seulement dans le pied de page. Le menu a maintenant 4 liens.
 ## Le HTML
-Qu’est-ce que « Effort » dans Squoosh ?
-Le temps de compression : il ne change pas la qualité, seulement un peu le poids.	
 J’ai vérifié toutes les pages avec les validateurs du W3C.
 J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
+
+Les listes Type, Mois et Objet étaient faites avec `details` et des boutons radio : le choix ne s’affichait pas dans le champ. Je les ai remplacées par des `select` avec un `label`, comme dans le cours. Le choix est maintenant visible, et sur téléphone la liste s’ouvre avec le menu du téléphone.
 ## Le CSS
 
 L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour comprendre à quoi sert chaque partie.
@@ -19,13 +19,14 @@ L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour 
 Sources : le cours R111 (partie 03 « Formulaires et interactions natives » : « popover + popovertarget (menu mobile !) »), le TD 2 de R112 « Menu POPOVER pour mobile », et la page MDN 
 
 Pour le pied de page, j’ai ajouté des classes BEM, l’icône du logo et deux div pour regrouper les lignes comme dans la maquette. L’IA a remplacé ce pied de page sur toutes les pages.
-J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
+
+Dans le carrousel, la troisième carte était plus petite, parce que son titre tient sur une ligne. J’ai enlevé `align-items: start` et ajouté `display: flex` sur les `li` : toutes les cartes ont maintenant la même hauteur. J’ai fait la même chose dans Figma (hauteur « Fill » au lieu de « Hug »).
 ## Le défi de ma charte
 Pour le défi « formes organiques », j’ai fait des images en arche (border-radius avec 4 valeurs : grand en haut, petit en bas) et des coins asymétriques sur les cartes, les filtres, les infos et la vidéo. Toutes les valeurs viennent des variables de la maquette. Les séparateurs ondulés  en SVG.
 
 ## L’accessibilité
-
-
+Chaque page a `lang="fr"`, un `title` et des titres dans l’ordre (h1, h2, h3). Les navigations ont un `aria-label` et les boutons avec seulement une icône aussi.
+Dans le formulaire, chaque champ a un `label` et l’aide est liée avec `aria-describedby`.
 Pour les personnes qui ont activé « réduire les animations », les animations et le défilement doux sont coupés (prefers-reduced-motion), aussi pour les boutons du carrousel.
 La vidéo a des sous-titres (track)
 Les photos ont un alt qui décrit l’image ; les icônes décoratives ont alt=""
@@ -33,6 +34,21 @@ Les boutons et les champs font au moins 48 × 48 px.
 J’ai ajouté un style :focus-visible pour tout le site : un contour de la couleur du texte, avec un petit espace. Sur le pied de page sombre, le contour est clair. Comme ça, on voit toujours où on est avec la touche Tab.
 
 ## Le poids des pages
+Les photos sont en WebP et pèsent toutes moins de 200 Ko. Les logos et les icônes sont en SVG.
+Poids de chaque page (HTML, CSS, JS, polices et images) :
+
+| Page | Poids |
+|---|---|
+| Accueil | 234 Ko |
+| Les rencontres | 263 Ko |
+| Rencontre avec Hélène Varenne | 195 Ko |
+| Club premiers romans | 187 Ko |
+| La librairie | 149 Ko + la vidéo (1,7 Mo) |
+| Contact | 109 Ko |
+| Mentions légales | 84 Ko |
+| Page 404 | 84 Ko |
+
+La page la plus lourde est La librairie, à cause de la vidéo. J’ai choisi la version la plus légère sur Pexels (1,7 Mo).
 
 ## Le JavaScript
 
@@ -73,10 +89,6 @@ Maintenant, la maquette et le site ont le même menu de 4 liens et les mêmes te
 
 
 J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vérifié toutes les informations qu’elle m’a données avec le cours afin de respecter les consignes.
-
-Pour le pied de page, j’ai ajouté des classes BEM, l’icône du logo et deux div pour regrouper les lignes comme dans la maquette. L’IA a remplacé ce pied de page sur toutes les pages.
-J’ai fait le fil d’Ariane et je l’ai ajouté sur toutes les pages, sauf l’accueil et la page 404. L’IA l’a remplacé sur toutes les pages.
-L’IA m’a aidé à bien organiser le CSS et à ajouter des commentaires pour comprendre à quoi sert chaque partie.
 
 **Ma question :** comment enlever le point après les numéros des étapes « 1. ?
 
