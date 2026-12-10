@@ -846,7 +846,7 @@ a {
   padding: 0;
 }
 
-.partenaires__nom {
+.partenaires__logo {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -855,7 +855,6 @@ a {
   padding: var(--espace-xs);
   border-radius: var(--rayons-moyen);
   background-color: var(--couleur-surface-alt);
-  color: var(--couleur-texte-doux);
 }
 
 /* Formulaire (contact) */
