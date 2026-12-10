@@ -445,7 +445,6 @@ a {
 /* Carrousel (R112 TD 3) */
 .carrousel {
   display: flex;
-  align-items: start;
   gap: var(--espace-m);
   margin: 0;
   padding: 0;
@@ -456,6 +455,7 @@ a {
 }
 
 .carrousel > * {
+  display: flex;
   flex: 0 0 100%;
   scroll-snap-align: center;
 }

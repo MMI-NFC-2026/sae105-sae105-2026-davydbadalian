@@ -25,9 +25,19 @@ Pour le défi « formes organiques », j’ai fait des images en arche (border-r
 
 ## L’accessibilité
 
+
+Pour les personnes qui ont activé « réduire les animations », les animations et le défilement doux sont coupés (prefers-reduced-motion), aussi pour les boutons du carrousel.
+La vidéo a des sous-titres (track)
+Les photos ont un alt qui décrit l’image ; les icônes décoratives ont alt=""
+Les boutons et les champs font au moins 48 × 48 px.
+
 ## Le poids des pages
 
 ## Le JavaScript
+
+Pour les boutons du carrousel, j’ai repris le code de mon TP 3 de R112, mais j’ai enlevé behavior: "smooth" dans scrollBy. Avec cette option, le défilement était toujours animé, même pour les personnes qui ont activé « réduire les animations » sur leur téléphone. Maintenant, c’est le CSS qui gère l’animation : scroll-behavior: smooth, et auto dans @media (prefers-reduced-motion: reduce). 
+L’IA m’a expliqué ce problème.
+
 
 ## L’IA
 Qu’est-ce que « Effort » dans Squoosh ?	
@@ -54,7 +64,6 @@ Ce que j’ai retenu : Le fil d’Ariane montre dans quelle partie du site je me
 **Ce que j’ai retenu :** j’ai envoyé toutes mes pages HTML à l’IA pour les vérifier et les comparer avec ma maquette Figma et le fichier CONTENU.md. Elle a trouvé des erreurs, que j’ai corrigées avec son aide :
 - dans la maquette Figma, le lien « Mentions légales » manquait dans le menu : je l’ai ajouté, puis je l’ai enlevé, car ce lien a sa place dans le pied de page ;
 - dans le HTML, le lien « Accueil » manquait dans le menu : je l’ai ajouté sur chaque page ;
-- le titre des livres n’était pas toujours balisé avec `cite` : je l’ai ajouté ;
 - une balise `section` n’était pas fermée et une ligne était en trop dans la page Hélène Varenne : je les ai corrigées.
 
 Maintenant, la maquette et le site ont le même menu de 4 liens et les mêmes textes. « Mentions légales » est seulement dans le pied de page.
