@@ -780,8 +780,9 @@ a {
   background-color: var(--couleur-surface-sombre);
 }
 
-/* Équipe */
-.equipe {
+/* Équipe et coups de cœur */
+.equipe,
+.coups-de-coeur {
   display: flex;
   flex-direction: column;
   gap: var(--espace-m);
@@ -805,6 +806,35 @@ a {
 
 .equipe__role {
   color: var(--couleur-texte-doux);
+}
+
+/* Coups de cœur (demande de la cliente #2) */
+.coups-de-coeur__livre {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-xs);
+  padding: var(--espace-m) var(--espace-m) var(--espace-l);
+  border-radius: var(--rayons-grand) var(--rayons-petit) var(--rayons-grand) var(--rayons-petit);
+  background-color: var(--couleur-surface-alt);
+}
+
+.coups-de-coeur__livre > * {
+  margin: 0;
+}
+
+.coups-de-coeur__titre {
+  font-weight: 700;
+}
+
+.coups-de-coeur__auteur,
+.coups-de-coeur__libraire {
+  font-size: var(--texte-s);
+  color: var(--couleur-texte-doux);
+}
+
+.coups-de-coeur__libraire {
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 /* Partenaires */
