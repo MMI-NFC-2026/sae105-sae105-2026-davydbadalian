@@ -1,4 +1,5 @@
 // *** CARROUSEL ***
+// Page : /index.html (section « Les prochaines rencontres »)
 const carrousel = document.querySelector(".carrousel");
 const boutonPrecedent = document.querySelector(".carrousel__bouton--precedent");
 const boutonSuivant = document.querySelector(".carrousel__bouton--suivant");
