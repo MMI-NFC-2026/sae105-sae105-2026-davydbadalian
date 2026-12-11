@@ -476,6 +476,8 @@ html:has(.menu:popover-open) {
 }
 
 /* le lien du titre couvre toute la carte : on peut toucher la photo ou les infos */
+/* Technique proposée par l’IA (Claude Opus 5.5), avec position: absolute et ::after vus en R111 (CM 9) et R112 (TD 4).
+   Prompt : « comment rendre toute la carte cliquable sans changer le lien du titre ? » */
 .carte__lien::after {
   content: "";
   position: absolute;
@@ -1104,6 +1106,8 @@ html:has(.menu:popover-open) {
 }
 
 /* Focus : toujours visible  */
+/* Code proposé par l’IA (Claude Opus 5.5) : outline n’est pas dans le cours, il ne change pas la taille du bouton.
+   Prompt : « comment rendre le focus bien visible au clavier sur tout le site ? » */
 :focus-visible {
   outline: 2px solid var(--couleur-texte);
   outline-offset: 2px;
