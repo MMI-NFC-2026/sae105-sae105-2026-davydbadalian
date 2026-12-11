@@ -12,7 +12,7 @@
 
 - **Nom** : Davyd BADALIAN
 - **Groupe** : Gr A1
-- **URL du site** : https://monumental-fox-d5dbc9.netlify.app
+- **URL du site** : https://sae105.badalian.fr
 - **URL Figma** : https://www.figma.com/design/FNkIb6dTP9dzzZ1zYBJPst
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.

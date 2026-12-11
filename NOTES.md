@@ -34,8 +34,7 @@ Les boutons et les champs font au moins 48 × 48 px.
 J’ai ajouté un style :focus-visible pour tout le site : un contour de la couleur du texte, avec un petit espace. Sur le pied de page sombre, le contour est clair. Comme ça, on voit toujours où on est avec la touche Tab.
 Dans le menu, la page courante n’est pas signalée que par la couleur : elle est aussi soulignée par un trait arrondi, comme le demande la note de la maquette. aria-current="page" l’annonce aux lecteurs d’écran.
 
-Toute la carte est cliquable
-
+Toute la carte est cliquable : le lien du titre couvre toute la carte, on peut toucher la photo ou les infos.
 
 ## Le poids des pages
 Les photos sont en WebP et pèsent toutes moins de 200 Ko. Les logos et les icônes sont en SVG.
@@ -108,4 +107,8 @@ J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vér
 Je n’ai pas trouvé sur Pexels de vidéo de rencontre d’auteur avec du son. Les sous-titres sont donc générés par l’IA : ces paroles sont inventées. La personne dans la vidéo ne les a pas dites.
 
 
-Le formulaire de contact est traité par Netlify , car un site statique ne reçoit rien. Le cours propose un hébergement qui traite . je l’ai trouvé avec l’IA, dans la documentation de Netlify. Les messages arrivent dans l’onglet Forms de Netlify.
+**Ma question :** où va le formulaire de contact quand on l’envoie, et comment le faire marcher sur Netlify ?
+
+**Ce que j’ai retenu :** un site statique ne reçoit rien. Le cours propose un hébergement qui traite le formulaire. L’IA (Claude Opus 5.5) m’a proposé d’ajouter data-netlify="true" sur la balise form de contact.html. Cet attribut n’est pas dans le cours, il vient de la documentation de Netlify.
+
+**Ce que j’ai vérifié :** j’ai lu la documentation de Netlify (docs.netlify.com/manage/forms/setup) et j’ai activé la détection des formulaires. Sur le site en ligne, Netlify a bien reconnu le formulaire « contact ». Les messages arrivent dans l’onglet Forms de Netlify.
