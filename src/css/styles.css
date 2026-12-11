@@ -419,6 +419,7 @@ a {
 
 /* Carte */
 .carte {
+  position: relative;
   overflow: hidden;
   border: 1px solid var(--couleur-bordure);
   border-radius: var(--rayons-grand) var(--rayons-petit) var(--rayons-grand) var(--rayons-petit);
@@ -451,6 +452,13 @@ a {
 .carte__lien {
   color: var(--couleur-texte);
   text-decoration: none;
+}
+
+/* le lien du titre couvre toute la carte : on peut toucher la photo ou les infos */
+.carte__lien::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
 .carte__info {
