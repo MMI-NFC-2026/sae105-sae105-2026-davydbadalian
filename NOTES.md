@@ -106,3 +106,6 @@ J’ai utilisé l’IA pour remplir l’en-tête et le pied de page. J’ai vér
 
 
 Je n’ai pas trouvé sur Pexels de vidéo de rencontre d’auteur avec du son. Les sous-titres sont donc générés par l’IA : ces paroles sont inventées. La personne dans la vidéo ne les a pas dites.
+
+
+Le formulaire de contact est traité par Netlify , car un site statique ne reçoit rien. Le cours propose un hébergement qui traite . je l’ai trouvé avec l’IA, dans la documentation de Netlify. Les messages arrivent dans l’onglet Forms de Netlify.
