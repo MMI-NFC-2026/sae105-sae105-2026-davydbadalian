@@ -23,6 +23,9 @@ if (carrousel) {
 
 // *** VISIONNEUSE (photo en grand) ***
 // Pages : /rencontre-helene-varenne.html et /club-premiers-romans.html
+// Code repris de mes TP de R112 : dialog du TP 5, ancres du TD 3, boutons du carrousel du TP 3.
+// L’IA (Claude Opus 5.5) m’a proposé de réunir ces trois exercices.
+// Prompt : « comment faire la visionneuse du ticket #3 avec ce qu’on a vu en cours ? »
 const visionneuse = document.querySelector(".visionneuse");
 
 if (visionneuse) {
