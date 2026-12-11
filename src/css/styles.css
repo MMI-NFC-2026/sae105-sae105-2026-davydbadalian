@@ -313,6 +313,9 @@ html:has(.menu:popover-open) {
 }
 
 /* Séparateur ondulé (défi) */
+/* Marges négatives proposées par l’IA (Claude Opus 5.5) : la vague prend toute la largeur de l’écran,
+   et -1px enlève le fin trait clair entre la vague et les blocs sur iPhone.
+   Prompt : « pourquoi il y a une ligne claire entre la vague et le bloc sur iPhone ? » */
 .vague {
   display: block;
   width: calc(100% + var(--espace-l) * 2);
