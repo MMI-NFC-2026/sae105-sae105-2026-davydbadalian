@@ -9,6 +9,7 @@
         content="Vendredi 8 janvier 2027 à 19 h, Hélène Varenne présente son roman Les Rives à la librairie Marque-Page. Entrée libre, sur réservation.">
     <link rel="icon" href="/public/icones/logo-livre.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/src/css/styles.css">
+    <script type="module" src="/src/js/script.js"></script>
 </head>
 
 <body>
@@ -40,7 +41,7 @@
         <h1>Rencontre avec Hélène Varenne</h1>
         <p class="chapo">Après deux romans salués par la critique, Hélène Varenne revient avec Les Rives, l’histoire d’une famille d’horlogers du Haut-Doubs sur trois générations. Elle sera à la librairie pour en parler.</p>
         <figure class="fiche__figure">
-            <img class="fiche__image" src="/public/img/item-1-rencontre-avec-helene-varenne.webp" alt="Une pile de romans neufs sur une table." width="780" height="520">
+            <a class="fiche__lien" href="#photo-1"><img class="fiche__image" src="/public/img/item-1-rencontre-avec-helene-varenne.webp" alt="Une pile de romans neufs sur une table." width="780" height="520"></a>
             <figcaption class="fiche__legende">Les Rives, en vitrine de la librairie depuis sa sortie.</figcaption>
         </figure>
         <ul class="infos">
@@ -81,8 +82,8 @@
         </section>
         <section class="fiche__bloc galerie">
             <h2 class="galerie__titre">En images</h2>
-            <img class="galerie__image" src="/public/img/fiche-1-galerie-1.webp" alt="Un public assis dans la librairie." width="400" height="400">
-            <img class="galerie__image" src="/public/img/fiche-1-galerie-2.webp" alt="Une autrice qui dédicace un livre." width="400" height="400">
+            <a class="galerie__lien" href="#photo-2"><img class="galerie__image" src="/public/img/fiche-1-galerie-1.webp" alt="Un public assis dans la librairie." width="400" height="400"></a>
+            <a class="galerie__lien" href="#photo-3"><img class="galerie__image" src="/public/img/fiche-1-galerie-2.webp" alt="Une autrice qui dédicace un livre." width="400" height="400"></a>
         </section>
         <section class="fiche__bloc">
             <h2>Un autre rendez-vous ?</h2>
@@ -119,6 +120,31 @@
         </nav>
         <p class="pied__copyright">© 2027 Marque-Page</p>
     </footer>
+    <dialog class="visionneuse" aria-label="Photos de la rencontre">
+        <button class="visionneuse__fermer" type="button" aria-label="Fermer la photo"><img src="/public/icones/fermer.svg" alt="" width="24" height="24"></button>
+        <ul class="visionneuse__photos">
+            <li>
+                <figure class="visionneuse__figure" id="photo-1">
+                    <img class="visionneuse__image" src="/public/img/item-1-rencontre-avec-helene-varenne.webp" alt="Une pile de romans neufs sur une table." width="780" height="520">
+                    <figcaption class="visionneuse__legende">Les Rives, en vitrine de la librairie depuis sa sortie.</figcaption>
+                </figure>
+            </li>
+            <li>
+                <figure class="visionneuse__figure" id="photo-2">
+                    <img class="visionneuse__image" src="/public/img/fiche-1-galerie-1.webp" alt="Un public assis dans la librairie." width="400" height="400">
+                </figure>
+            </li>
+            <li>
+                <figure class="visionneuse__figure" id="photo-3">
+                    <img class="visionneuse__image" src="/public/img/fiche-1-galerie-2.webp" alt="Une autrice qui dédicace un livre." width="400" height="400">
+                </figure>
+            </li>
+        </ul>
+        <div class="visionneuse__controles">
+            <button class="carrousel__bouton visionneuse__bouton--precedent" type="button" aria-label="Photo précédente"><img src="/public/icones/fleche-gauche-sombre.svg" alt="" width="24" height="24"></button>
+            <button class="carrousel__bouton visionneuse__bouton--suivant" type="button" aria-label="Photo suivante"><img src="/public/icones/fleche-sombre.svg" alt="" width="24" height="24"></button>
+        </div>
+    </dialog>
 </body>
 
 </html>

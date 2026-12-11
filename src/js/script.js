@@ -19,3 +19,40 @@ if (carrousel) {
     carrousel.scrollBy({ left: scrollAmount });
   });
 }
+
+// *** VISIONNEUSE (photo en grand) ***
+// Pages : /rencontre-helene-varenne.html et /club-premiers-romans.html
+const visionneuse = document.querySelector(".visionneuse");
+
+if (visionneuse) {
+  const photos = document.querySelector(".visionneuse__photos");
+  const premierePhoto = document.querySelector(".visionneuse__photos > li");
+  const liensPhoto = document.querySelectorAll(".fiche__lien, .galerie__lien");
+  const boutonPhotoPrecedente = document.querySelector(".visionneuse__bouton--precedent");
+  const boutonPhotoSuivante = document.querySelector(".visionneuse__bouton--suivant");
+  const boutonFermer = document.querySelector(".visionneuse__fermer");
+
+  // Ouvrir la visionneuse au clic sur une photo (l'ancre #photo-… montre la bonne photo)
+  liensPhoto.forEach((lien) => {
+    lien.addEventListener("click", () => {
+      visionneuse.showModal();
+    });
+  });
+
+  // Photo précédente (comme le carrousel)
+  boutonPhotoPrecedente.addEventListener("click", () => {
+    const scrollAmount = premierePhoto.clientWidth;
+    photos.scrollBy({ left: -scrollAmount });
+  });
+
+  // Photo suivante
+  boutonPhotoSuivante.addEventListener("click", () => {
+    const scrollAmount = premierePhoto.clientWidth;
+    photos.scrollBy({ left: scrollAmount });
+  });
+
+  // Fermer la visionneuse : on revient à la fiche, au même endroit
+  boutonFermer.addEventListener("click", () => {
+    visionneuse.close();
+  });
+}

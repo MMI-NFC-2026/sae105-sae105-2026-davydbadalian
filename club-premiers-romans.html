@@ -9,6 +9,7 @@
         content="Mardi 12 janvier 2027 à 18 h 30, le club de lecture de Marque-Page parle d’un premier roman : Le Silence des forges, de Mathis Roy. Entrée libre.">
     <link rel="icon" href="/public/icones/logo-livre.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/src/css/styles.css">
+    <script type="module" src="/src/js/script.js"></script>
 </head>
 
 <body>
@@ -40,7 +41,7 @@
         <h1>Club de lecture : premiers romans</h1>
         <p class="chapo">Chaque mois, le club lit un premier roman paru dans l’année. Ce mois-ci : Le Silence des forges, de Mathis Roy, un huis clos dans une usine désaffectée de la vallée.</p>
         <figure class="fiche__figure">
-            <img class="fiche__image" src="/public/img/item-2-club-de-lecture-premiers-romans.webp" alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520">
+            <a class="fiche__lien" href="#photo-1"><img class="fiche__image" src="/public/img/item-2-club-de-lecture-premiers-romans.webp" alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520"></a>
             <figcaption class="fiche__legende">Le club se retrouve autour de la grande table du café.</figcaption>
         </figure>
         <ul class="infos">
@@ -81,8 +82,8 @@
         </section>
         <section class="fiche__bloc galerie">
             <h2 class="galerie__titre">En images</h2>
-            <img class="galerie__image" src="/public/img/fiche-2-galerie-1.webp" alt="Des tasses et des livres sur une grande table." width="400" height="400">
-            <img class="galerie__image" src="/public/img/fiche-2-galerie-2.webp" alt="Une étagère de romans en gros plan." width="400" height="400">
+            <a class="galerie__lien" href="#photo-2"><img class="galerie__image" src="/public/img/fiche-2-galerie-1.webp" alt="Des tasses et des livres sur une grande table." width="400" height="400"></a>
+            <a class="galerie__lien" href="#photo-3"><img class="galerie__image" src="/public/img/fiche-2-galerie-2.webp" alt="Une étagère de romans en gros plan." width="400" height="400"></a>
         </section>
         <section class="fiche__bloc">
             <h2>Un autre rendez-vous ?</h2>
@@ -119,6 +120,31 @@
         </nav>
         <p class="pied__copyright">© 2027 Marque-Page</p>
     </footer>
+    <dialog class="visionneuse" aria-label="Photos du club de lecture">
+        <button class="visionneuse__fermer" type="button" aria-label="Fermer la photo"><img src="/public/icones/fermer.svg" alt="" width="24" height="24"></button>
+        <ul class="visionneuse__photos">
+            <li>
+                <figure class="visionneuse__figure" id="photo-1">
+                    <img class="visionneuse__image" src="/public/img/item-2-club-de-lecture-premiers-romans.webp" alt="Des lecteurs autour d’une table, livres ouverts." width="780" height="520">
+                    <figcaption class="visionneuse__legende">Le club se retrouve autour de la grande table du café.</figcaption>
+                </figure>
+            </li>
+            <li>
+                <figure class="visionneuse__figure" id="photo-2">
+                    <img class="visionneuse__image" src="/public/img/fiche-2-galerie-1.webp" alt="Des tasses et des livres sur une grande table." width="400" height="400">
+                </figure>
+            </li>
+            <li>
+                <figure class="visionneuse__figure" id="photo-3">
+                    <img class="visionneuse__image" src="/public/img/fiche-2-galerie-2.webp" alt="Une étagère de romans en gros plan." width="400" height="400">
+                </figure>
+            </li>
+        </ul>
+        <div class="visionneuse__controles">
+            <button class="carrousel__bouton visionneuse__bouton--precedent" type="button" aria-label="Photo précédente"><img src="/public/icones/fleche-gauche-sombre.svg" alt="" width="24" height="24"></button>
+            <button class="carrousel__bouton visionneuse__bouton--suivant" type="button" aria-label="Photo suivante"><img src="/public/icones/fleche-sombre.svg" alt="" width="24" height="24"></button>
+        </div>
+    </dialog>
 </body>
 
 </html>

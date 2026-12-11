@@ -472,7 +472,7 @@ a {
   list-style: none;
 }
 
-/* Carrousel (R112 TD 3) */
+/* Carrousel  */
 .carrousel {
   display: flex;
   gap: var(--espace-m);
@@ -731,9 +731,103 @@ a {
   margin-bottom: var(--espace-xs);
 }
 
-.galerie__image {
+/* chaque photo est un lien qui ouvre la visionneuse */
+.galerie__lien {
   width: calc((100% - var(--espace-xs)) / 2);
+}
+
+.galerie__image {
+  display: block;
+  width: 100%;
   border-radius: var(--rayons-arche-petite) var(--rayons-arche-petite) var(--rayons-moyen) var(--rayons-moyen);
+}
+
+/* Visionneuse : photo en grand (R112 TD 5, TP 5) */
+.visionneuse {
+  width: calc(100% - var(--espace-m) * 2);
+  max-width: 40rem;
+  padding: var(--espace-xs) var(--espace-m) var(--espace-m);
+  border: 0;
+  border-radius: var(--rayons-moyen);
+  background-color: var(--couleur-surface-sombre);
+  color: var(--couleur-texte-inverse);
+}
+
+.visionneuse[open] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-m);
+  animation: zoom var(--duree);
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+/* fond sombre derrière la visionneuse */
+.visionneuse::backdrop {
+  background-color: color-mix(in srgb, var(--couleur-texte) 80%, transparent);
+  animation: fade var(--duree);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.visionneuse__fermer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-self: end;
+  margin-bottom: calc(var(--espace-xs) * -1);
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+/* les photos défilent comme le carrousel (R112 TD 3) */
+.visionneuse__photos {
+  display: flex;
+  gap: var(--espace-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: scroll;
+  scroll-snap-type: x mandatory;
+}
+
+.visionneuse__photos > * {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+}
+
+.visionneuse__figure {
+  margin: 0;
+}
+
+.visionneuse__image {
+  display: block;
+  width: 100%;
+  border-radius: var(--rayons-moyen);
+}
+
+.visionneuse__legende {
+  margin-top: var(--espace-xs);
+  font-size: var(--texte-s);
+  line-height: 1.45;
+}
+
+.visionneuse__controles {
+  display: flex;
+  justify-content: center;
+  gap: var(--espace-m);
 }
 
 /* Programme (fiche) */
@@ -980,7 +1074,7 @@ a {
   border-color: var(--couleur-texte);
 }
 
-/* Focus : toujours visible (R111) */
+/* Focus : toujours visible  */
 :focus-visible {
   outline: 2px solid var(--couleur-texte);
   outline-offset: 2px;
@@ -1000,5 +1094,10 @@ a {
 
   .carrousel {
     scroll-behavior: auto;
+  }
+
+  .visionneuse[open],
+  .visionneuse::backdrop {
+    animation: none;
   }
 }
