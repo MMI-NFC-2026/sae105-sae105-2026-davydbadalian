@@ -569,6 +569,8 @@ html:has(.menu:popover-open) {
 }
 
 /* numéro de l’étape : grand et vert, sans point (::marker n’est pas dans le cours) */
+/* Code proposé par l’IA (Claude Opus 5.5) : ::marker et counter(list-item) changent le numéro de la liste <ol>.
+   Prompt : « comment faire les numéros des étapes grands et verts comme dans la maquette, sans le point ? » */
 .etapes__etape::marker {
   content: counter(list-item);
   font-family: var(--police-titre);
